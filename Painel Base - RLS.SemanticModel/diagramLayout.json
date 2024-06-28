@@ -1,0 +1,1756 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 643.72090184411343,
+        "y": 74.4186046511628
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 3069.5791745983615,
+            "y": 141.66116116632458
+          },
+          "nodeIndex": "Calendário",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 40
+        },
+        {
+          "location": {
+            "x": 3317.2413433896295,
+            "y": 602.80847701807511
+          },
+          "nodeIndex": "Indicador Medidas",
+          "nodeLineageTag": "81abb08b-3ef7-49f6-8ed7-e544b299ff28",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 41
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 878.8
+          },
+          "nodeIndex": "Medidas_Checkpoint",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 44
+        },
+        {
+          "location": {
+            "x": 2196.569355717646,
+            "y": 572.8924424405983
+          },
+          "nodeIndex": "NINJA - contas com dt criação",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 42
+        },
+        {
+          "location": {
+            "x": 2133.9750693409005,
+            "y": 1316.3744953600906
+          },
+          "nodeIndex": "Hierarquia - Oportunidade",
+          "nodeLineageTag": "b325e16b-cd1c-4138-bfbe-f3fca9e4fc72",
+          "size": {
+            "height": 224,
+            "width": 464.19263353817405
+          },
+          "zIndex": 45
+        },
+        {
+          "location": {
+            "x": 3094.8217176704929,
+            "y": 1331.7461847009786
+          },
+          "nodeIndex": "Emissão",
+          "nodeLineageTag": "fcc6fd21-8a0d-4e1d-9e4e-31f28f866622",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 47
+        },
+        {
+          "location": {
+            "x": 1520.3306371371496,
+            "y": 0
+          },
+          "nodeIndex": "Metas",
+          "nodeLineageTag": "7eca6ce6-bed6-402a-be5c-c0f2e2a2b5f3",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 43
+        },
+        {
+          "location": {
+            "x": 3727.54651508229,
+            "y": 860.66270963297347
+          },
+          "nodeIndex": "NINJA - Oportunidades e produto",
+          "nodeLineageTag": "f2a1f6f4-b97e-4624-9961-7cf484dac162",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 38
+        },
+        {
+          "location": {
+            "x": 2109.54097,
+            "y": 1862.217702857143
+          },
+          "nodeIndex": "Hierarquia - Ambos",
+          "nodeLineageTag": "f426fc81-51b3-4d1e-bc30-0703cb3c914f",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 39
+        },
+        {
+          "location": {
+            "x": 3827.1000000000004,
+            "y": 55
+          },
+          "nodeIndex": "RenovavelTipo",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 23
+        },
+        {
+          "location": {
+            "x": 4875.8,
+            "y": 580
+          },
+          "nodeIndex": "Metas - Times",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 24
+        },
+        {
+          "location": {
+            "x": 2625.7426816616789,
+            "y": 65.769323868049767
+          },
+          "nodeIndex": "Produtos",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 25
+        },
+        {
+          "location": {
+            "x": 4567.6,
+            "y": 1240
+          },
+          "nodeIndex": "Renovacao",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 26
+        },
+        {
+          "location": {
+            "x": 6209.9627906976748,
+            "y": 235.58139534883725
+          },
+          "nodeIndex": "CAVA",
+          "nodeLineageTag": "dfb98764-f150-4bc4-8b49-5823068ed4ee",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 27
+        },
+        {
+          "location": {
+            "x": 4292.7,
+            "y": 1025
+          },
+          "nodeIndex": "Grupo de Produto",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 28
+        },
+        {
+          "location": {
+            "x": 5435.5,
+            "y": 1222
+          },
+          "nodeIndex": "TipoCliente",
+          "size": {
+            "height": 220,
+            "width": 234
+          },
+          "zIndex": 29
+        },
+        {
+          "location": {
+            "x": 4140.9160029309987,
+            "y": 2178.2423852711236
+          },
+          "nodeIndex": "emails - permissoes",
+          "nodeLineageTag": "0d56d227-a54b-4d79-81ff-78de1b423c65",
+          "size": {
+            "height": 124,
+            "width": 234
+          },
+          "zIndex": 48
+        },
+        {
+          "location": {
+            "x": 1173.6179351597093,
+            "y": 609.23163161982939
+          },
+          "nodeIndex": "Balcoes",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 30
+        },
+        {
+          "location": {
+            "x": 7201.6,
+            "y": 725
+          },
+          "nodeIndex": "Medidas Seguradora",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 31
+        },
+        {
+          "location": {
+            "x": 3898.8999999999996,
+            "y": 1970
+          },
+          "nodeIndex": "flgbalcao",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 32
+        },
+        {
+          "location": {
+            "x": 2860.6823680545353,
+            "y": 1788.8787200446739
+          },
+          "nodeIndex": "Times Comerciais",
+          "nodeLineageTag": "612494d8-57ca-42a8-893e-0450945d57d9",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 33
+        },
+        {
+          "location": {
+            "x": 6512.8998779296871,
+            "y": 345
+          },
+          "nodeIndex": "Medidas",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 34
+        },
+        {
+          "location": {
+            "x": 7962.9,
+            "y": 98
+          },
+          "nodeIndex": "Clientes",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 35
+        },
+        {
+          "location": {
+            "x": 11127.1,
+            "y": 0
+          },
+          "nodeIndex": "Rank",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 36
+        },
+        {
+          "location": {
+            "x": 3502.4649297629753,
+            "y": 1946.285758828659
+          },
+          "nodeIndex": "Emissão Hierarquia",
+          "nodeLineageTag": "06fb761a-65cf-40ab-adc7-044217ae9de3",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 46
+        },
+        {
+          "location": {
+            "x": 1305.895339339565,
+            "y": 938.37241766053614
+          },
+          "nodeIndex": "Times com meta",
+          "nodeLineageTag": "38ff37d4-90d9-42ae-bef6-b5298822e4e0",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 37
+        },
+        {
+          "location": {
+            "x": 11910.4,
+            "y": 0
+          },
+          "nodeIndex": "Seg CNPJ",
+          "nodeLineageTag": "4f4e3a43-4198-4f4c-b1e4-eef69806f51e",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 21
+        },
+        {
+          "location": {
+            "x": 12291.2,
+            "y": 309.4
+          },
+          "nodeIndex": "Seguradoras",
+          "nodeLineageTag": "1f5cedb4-ab8f-46cb-9620-7a2a63212eca",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 22
+        },
+        {
+          "location": {
+            "x": 13763.1,
+            "y": 1166.421745109335
+          },
+          "nodeIndex": "Emissão - WD",
+          "nodeLineageTag": "ff132815-b7ee-41f5-9538-92f2af752e22",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 14
+        },
+        {
+          "location": {
+            "x": 6251.751162790697,
+            "y": 575.7240706907304
+          },
+          "nodeIndex": "Base de calculo para RENOVAÇÂO -  WD",
+          "nodeLineageTag": "e11d3b56-4766-4a56-836a-7a8bf47a4c13",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 15
+        },
+        {
+          "location": {
+            "x": 14331.1,
+            "y": 1168.421745109335
+          },
+          "nodeIndex": "Metas2023",
+          "nodeLineageTag": "8b061eb7-eb95-444a-85df-7513cc29ec97",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 16
+        },
+        {
+          "location": {
+            "x": 14615.1,
+            "y": 1216.421745109335
+          },
+          "nodeIndex": "Metas2022Time",
+          "nodeLineageTag": "bb53aa50-f317-42d4-bca3-701ac9cf6371",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 17
+        },
+        {
+          "location": {
+            "x": 15183.1,
+            "y": 1204.421745109335
+          },
+          "nodeIndex": "Sinistros",
+          "nodeLineageTag": "5073138b-4cf6-4ee4-b2bc-45219003dd93",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 18
+        },
+        {
+          "location": {
+            "x": 15751.1,
+            "y": 1264.421745109335
+          },
+          "nodeIndex": "usuarios checkpoint",
+          "nodeLineageTag": "f5cb517e-6685-4027-b547-da7939b2df00",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 19
+        },
+        {
+          "location": {
+            "x": 2694.6639942868351,
+            "y": 1320.1191076666689
+          },
+          "nodeIndex": "crossell",
+          "nodeLineageTag": "9276e66b-cc11-4434-a40e-f1fd2d18fa72",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 20
+        },
+        {
+          "location": {
+            "x": 16035.1,
+            "y": 1252.421745109335
+          },
+          "nodeIndex": "Times Emissao",
+          "nodeLineageTag": "b06c0af1-cde3-489e-a5e5-d30182860d6a",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 13
+        },
+        {
+          "location": {
+            "x": 16319.1,
+            "y": 1168.5169482651802
+          },
+          "nodeIndex": "Atualização",
+          "nodeLineageTag": "b839327b-cb74-4a57-97e7-af2848685671",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 16603.1,
+            "y": 0
+          },
+          "nodeIndex": "UsuariosEmissao",
+          "nodeLineageTag": "a7866a05-7e7b-4969-b0c9-adfa482ce7d9",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 7565.4,
+            "y": 0
+          },
+          "nodeIndex": "DC - IndicadorMedidasDesempenho",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 11519,
+            "y": 98
+          },
+          "nodeIndex": "DC - SelectAcumuladoMensal",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 3379.8951583301896,
+            "y": 384.19152145186945
+          },
+          "nodeIndex": "DC - KR3 Renovação",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 15735.094009389848,
+            "y": 515.22971708972227
+          },
+          "nodeIndex": "DC - KR2 Canais",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 16734.560804234963,
+            "y": 1344.0127124338132
+          },
+          "nodeIndex": "Comissão Receita",
+          "nodeLineageTag": "3ff7c564-207f-437d-a81c-ec77576ecfb6",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 17119.734760609732,
+            "y": 1088.743037888243
+          },
+          "nodeIndex": "Emissão Parceiro",
+          "nodeLineageTag": "aa497c46-8fa8-4f30-84a8-71fbecffb4c7",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 8
+        },
+        {
+          "location": {
+            "x": 17428.639119101983,
+            "y": 1263.9169942630117
+          },
+          "nodeIndex": "CMG - EmpresasTipo",
+          "nodeLineageTag": "ccfce174-d8ad-457a-b2e7-138dd5aeb52c",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 9
+        },
+        {
+          "location": {
+            "x": 17739.1,
+            "y": 1082.5169482651802
+          },
+          "nodeIndex": "NINJA - Oportunidades e cotaçõe",
+          "nodeLineageTag": "ca3d1593-3f2a-4893-b23a-a3a442fd7efd",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 10
+        },
+        {
+          "location": {
+            "x": 18023.1,
+            "y": 1082.5169482651802
+          },
+          "nodeIndex": "NINJA - leads por status",
+          "nodeLineageTag": "8c22322e-00d5-4a94-baf8-6c983583efe2",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 11
+        },
+        {
+          "location": {
+            "x": 18591.1,
+            "y": 1132.5169482651802
+          },
+          "nodeIndex": "TabelaVirtualPSAE",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 12
+        },
+        {
+          "location": {
+            "x": 19978.430303164652,
+            "y": 401.89408222427363
+          },
+          "nodeIndex": "cnpjgrupo",
+          "nodeLineageTag": "3ce550cb-533a-4fc7-aac7-0e0ef5f5d3c3",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 18357.197533116097,
+            "y": 169.12432274290236
+          },
+          "nodeIndex": "contas",
+          "nodeLineageTag": "47415c2e-7e3d-40d0-801d-88d5062b16b4",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 19492.786806878346,
+            "y": 418.61385335415497
+          },
+          "nodeIndex": "EmissaoRFM",
+          "nodeLineageTag": "13ceb825-a2a2-4d54-acb9-a36cf1dceeda",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 19516.89066339429,
+            "y": 0
+          },
+          "nodeIndex": "OPs perdidas",
+          "nodeLineageTag": "5da86d66-bf61-4b28-8613-f5dd153452ba",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 18877.17605197477,
+            "y": 147.76394871059517
+          },
+          "nodeIndex": "rfm",
+          "nodeLineageTag": "c486e071-b1cf-4cc4-a68f-3b7567813070",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 18882.282975674785,
+            "y": 662.9796509597561
+          },
+          "nodeIndex": "crossellRFM",
+          "nodeLineageTag": "bf75049f-a1fe-4580-8c4e-cea96fb37f00",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3434.5233264204708,
+            "y": 1211.627906976744
+          },
+          "nodeIndex": "CelulaTecnica",
+          "nodeLineageTag": "b6ba444f-14e2-49ce-b193-44426b0818b6",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 20262.430303164652,
+            "y": 0
+          },
+          "nodeIndex": "Produtos Crossell",
+          "nodeLineageTag": "51e6f073-e7f8-4f20-81dc-8740e369609c",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 20629.790717081225,
+            "y": 0
+          },
+          "nodeIndex": "Produtos ja emitidos",
+          "nodeLineageTag": "f22d43d4-0c51-48ca-811d-a885af21397e",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 21301.703029779073,
+            "y": 12.561732656752781
+          },
+          "nodeIndex": "Base BB",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 20913.790717081225,
+            "y": 87.4382673432472
+          },
+          "nodeIndex": "Hierarquia BB",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 21017.24558616483,
+            "y": 0
+          },
+          "nodeIndex": "campanhaBB",
+          "nodeLineageTag": "545f21d0-578e-44b2-9818-b04a7a12d457",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 43,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    },
+    {
+      "ordinal": 1,
+      "scrollPosition": {
+        "x": 0,
+        "y": 75.053118995520421
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1106.5986728236005,
+            "y": 308.35365871327542
+          },
+          "nodeIndex": "Calendário",
+          "nodeLineageTag": "d47ee0fe-8d25-4144-aac9-e616efbba525",
+          "size": {
+            "height": 124,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 1368.108033116059,
+            "y": 846.17077228399319
+          },
+          "nodeIndex": "CAVA",
+          "nodeLineageTag": "dfb98764-f150-4bc4-8b49-5823068ed4ee",
+          "size": {
+            "height": 124,
+            "width": 234
+          },
+          "zIndex": 8
+        },
+        {
+          "location": {
+            "x": 1670.2742006701358,
+            "y": 55.52186882031733
+          },
+          "nodeIndex": "Emissão",
+          "nodeLineageTag": "fcc6fd21-8a0d-4e1d-9e4e-31f28f866622",
+          "size": {
+            "height": 309.22103669579712,
+            "width": 234
+          },
+          "zIndex": 9
+        },
+        {
+          "location": {
+            "x": 481.57469540907243,
+            "y": 947.57809565265688
+          },
+          "nodeIndex": "Indicador Medidas",
+          "nodeLineageTag": "81abb08b-3ef7-49f6-8ed7-e544b299ff28",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 10
+        },
+        {
+          "location": {
+            "x": 1948.3259116553859,
+            "y": 566.34656016801284
+          },
+          "nodeIndex": "Grupo de Produto",
+          "nodeLineageTag": "a51c585b-ae81-4958-ad66-507af925e265",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 11
+        },
+        {
+          "location": {
+            "x": 185.2210366957971,
+            "y": 415.71832680612243
+          },
+          "nodeIndex": "Metas",
+          "nodeLineageTag": "7eca6ce6-bed6-402a-be5c-c0f2e2a2b5f3",
+          "size": {
+            "height": 200.14642619716096,
+            "width": 234
+          },
+          "zIndex": 12
+        },
+        {
+          "location": {
+            "x": 596.63055085263875,
+            "y": 339.29169089273859
+          },
+          "nodeIndex": "Metas - Times",
+          "nodeLineageTag": "dbe7ffba-b4bb-4e38-9c41-cfd04ccfa23f",
+          "size": {
+            "height": 183.68233404642353,
+            "width": 234
+          },
+          "zIndex": 13
+        },
+        {
+          "location": {
+            "x": 1105.2695961084178,
+            "y": 645.8851405387685
+          },
+          "nodeIndex": "Produtos",
+          "nodeLineageTag": "345a78d4-26e6-4791-a065-16c09dd9095d",
+          "size": {
+            "height": 224.84256442326739,
+            "width": 234
+          },
+          "zIndex": 14
+        },
+        {
+          "location": {
+            "x": 1946.3608624817134,
+            "y": 358.79222482337781
+          },
+          "nodeIndex": "Renovacao",
+          "nodeLineageTag": "d6529da0-78b4-4580-a219-476ab5602b19",
+          "size": {
+            "height": 124,
+            "width": 234
+          },
+          "zIndex": 18
+        },
+        {
+          "location": {
+            "x": 700.91390773862383,
+            "y": 513.56249121364237
+          },
+          "nodeIndex": "RenovavelTipo",
+          "nodeLineageTag": "ba49d1d5-f731-4cb0-a861-366c5a99351d",
+          "size": {
+            "height": 150.75414974494845,
+            "width": 234
+          },
+          "zIndex": 17
+        },
+        {
+          "location": {
+            "x": 307.1171047411093,
+            "y": 655.483853638446
+          },
+          "nodeIndex": "TipoCliente",
+          "nodeLineageTag": "113deff6-202b-4501-88b8-38a1ed9fae66",
+          "size": {
+            "height": 196.03040315947658,
+            "width": 234
+          },
+          "zIndex": 15
+        },
+        {
+          "location": {
+            "x": 30.870172782632835,
+            "y": 899.5888701829665
+          },
+          "nodeIndex": "Balcoes",
+          "nodeLineageTag": "0d241f80-d732-4483-ad94-574f75b50d54",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 16
+        },
+        {
+          "location": {
+            "x": 769.6963080469792,
+            "y": 946.78013770180848
+          },
+          "nodeIndex": "Medidas Seguradora",
+          "nodeLineageTag": "024201c3-d1a3-446b-87dd-eed1aed97633",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 1960.6800487089308,
+            "y": 741.23867002195539
+          },
+          "nodeIndex": "Seg CNPJ",
+          "nodeLineageTag": "4f4e3a43-4198-4f4c-b1e4-eef69806f51e",
+          "size": {
+            "height": 176.6961382261062,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 63.19342833643185,
+            "y": 0
+          },
+          "nodeIndex": "emails - permissoes",
+          "nodeLineageTag": "0d56d227-a54b-4d79-81ff-78de1b423c65",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 1013.949965417765,
+            "y": 0
+          },
+          "nodeIndex": "Emissão Hierarquia",
+          "nodeLineageTag": "06fb761a-65cf-40ab-adc7-044217ae9de3",
+          "size": {
+            "height": 247.73086355669113,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 1413.2489846969083,
+            "y": 0
+          },
+          "nodeIndex": "Times com meta",
+          "nodeLineageTag": "38ff37d4-90d9-42ae-bef6-b5298822e4e0",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 1044.8649228241561,
+            "y": 952.5278630906746
+          },
+          "nodeIndex": "Medidas",
+          "nodeLineageTag": "a23e9633-7238-460f-90f1-8248774314ec",
+          "size": {
+            "height": 300,
+            "width": 256.63812670726406
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 676.069257077497,
+            "y": 0
+          },
+          "nodeIndex": "UsuariosEmissao",
+          "nodeLineageTag": "1c527822-11bb-45c5-bd86-e2a9b6a7f98d",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 12.062108409994352,
+            "y": 223.84017858875549
+          },
+          "nodeIndex": "Times Comerciais",
+          "nodeLineageTag": "612494d8-57ca-42a8-893e-0450945d57d9",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Emissao",
+      "zoomValue": 74.613821183557178,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    },
+    {
+      "ordinal": 2,
+      "scrollPosition": {
+        "x": 0,
+        "y": 728.77535687452848
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1417.8221211673688,
+            "y": 776.09594079945873
+          },
+          "nodeIndex": "Emissão",
+          "nodeLineageTag": "fcc6fd21-8a0d-4e1d-9e4e-31f28f866622",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 801.98442357169279,
+            "y": 517.24503101625214
+          },
+          "nodeIndex": "NINJA - contas com dt criação",
+          "nodeLineageTag": "22299c71-2ae6-4f82-8224-1784e79e3a1e",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 13
+        },
+        {
+          "location": {
+            "x": 334.53118527392047,
+            "y": 493.9672592628811
+          },
+          "nodeIndex": "NINJA - Oportunidades e produto",
+          "nodeLineageTag": "f2a1f6f4-b97e-4624-9961-7cf484dac162",
+          "size": {
+            "height": 300,
+            "width": 292.61049998777639
+          },
+          "zIndex": 12
+        },
+        {
+          "location": {
+            "x": 1733.9633146160666,
+            "y": 39.07366665851751
+          },
+          "nodeIndex": "Calendário",
+          "nodeLineageTag": "d47ee0fe-8d25-4144-aac9-e616efbba525",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 8
+        },
+        {
+          "location": {
+            "x": 1225.3505554061546,
+            "y": 23.87835184687183
+          },
+          "nodeIndex": "Produtos",
+          "nodeLineageTag": "345a78d4-26e6-4791-a065-16c09dd9095d",
+          "size": {
+            "height": 173.82924074119347,
+            "width": 234
+          },
+          "zIndex": 9
+        },
+        {
+          "location": {
+            "x": 2285.4820921520859,
+            "y": 0
+          },
+          "nodeIndex": "Medidas_Checkpoint",
+          "nodeLineageTag": "04bcc883-03e2-4ad1-8f8e-c5436e73e1d7",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 10
+        },
+        {
+          "location": {
+            "x": 352.94239760196041,
+            "y": 1051.3405642039384
+          },
+          "nodeIndex": "Hierarquia - Oportunidade",
+          "nodeLineageTag": "4324e704-2ad9-4b7e-a1cf-e96680fd911c",
+          "size": {
+            "height": 486.35859698891068,
+            "width": 333.85492590510034
+          },
+          "zIndex": 11
+        },
+        {
+          "location": {
+            "x": 25.504092592139841,
+            "y": 764.57211119531883
+          },
+          "nodeIndex": "Balcoes",
+          "nodeLineageTag": "0d241f80-d732-4483-ad94-574f75b50d54",
+          "size": {
+            "height": 168,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 1390.5166685048732,
+            "y": 1085.0153898068468
+          },
+          "nodeIndex": "Times Comerciais",
+          "nodeLineageTag": "612494d8-57ca-42a8-893e-0450945d57d9",
+          "size": {
+            "height": 158.73214814090443,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 387.59272210134344,
+            "y": 0
+          },
+          "nodeIndex": "Metas",
+          "nodeLineageTag": "7eca6ce6-bed6-402a-be5c-c0f2e2a2b5f3",
+          "size": {
+            "height": 204.48659261251271,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 2230.7168966284912,
+            "y": 746.93067514499751
+          },
+          "nodeIndex": "Emissão Hierarquia",
+          "nodeLineageTag": "06fb761a-65cf-40ab-adc7-044217ae9de3",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 1779.0494069963283,
+            "y": 1144.9377151288152
+          },
+          "nodeIndex": "emails - permissoes",
+          "nodeLineageTag": "0d56d227-a54b-4d79-81ff-78de1b423c65",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 1691.9448013198771,
+            "y": 642.36120080966123
+          },
+          "nodeIndex": "Seg CNPJ",
+          "nodeLineageTag": "4f4e3a43-4198-4f4c-b1e4-eef69806f51e",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 2201.9263181582278,
+            "y": 1227.519289429071
+          },
+          "nodeIndex": "usuarios checkpoint",
+          "nodeLineageTag": "f5cb517e-6685-4027-b547-da7939b2df00",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 14
+        }
+      ],
+      "name": "Checkpoint",
+      "zoomValue": 79.860000000000213,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    },
+    {
+      "ordinal": 3,
+      "scrollPosition": {
+        "x": 279.52255108026691,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1100.4627924765009,
+            "y": 51.091973889431678
+          },
+          "nodeIndex": "Hierarquia - Ambos",
+          "nodeLineageTag": "f426fc81-51b3-4d1e-bc30-0703cb3c914f",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 1457.4173022573902,
+            "y": 520.74375651505284
+          },
+          "nodeIndex": "emails - permissoes",
+          "nodeLineageTag": "0d56d227-a54b-4d79-81ff-78de1b423c65",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 842.907720277803,
+            "y": 347.09477833190255
+          },
+          "nodeIndex": "Base de calculo para RENOVAÇÂO -  WD",
+          "nodeLineageTag": "e11d3b56-4766-4a56-836a-7a8bf47a4c13",
+          "size": {
+            "height": 375.71428571428578,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 296.57142857142856,
+            "y": 56.428571428571431
+          },
+          "nodeIndex": "Sinistros",
+          "nodeLineageTag": "5073138b-4cf6-4ee4-b2bc-45219003dd93",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 418.00000000000006,
+            "y": 393.57142857142856
+          },
+          "nodeIndex": "Calendário",
+          "nodeLineageTag": "d47ee0fe-8d25-4144-aac9-e616efbba525",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 1455.4177016151193,
+            "y": 155.06681405262441
+          },
+          "nodeIndex": "Times Comerciais",
+          "nodeLineageTag": "612494d8-57ca-42a8-893e-0450945d57d9",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 6
+        }
+      ],
+      "name": "Renovacao",
+      "zoomValue": 60.67489204290132,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    },
+    {
+      "ordinal": 4,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 198,
+            "y": 0
+          },
+          "nodeIndex": "Calendário",
+          "nodeLineageTag": "d47ee0fe-8d25-4144-aac9-e616efbba525",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 368
+          },
+          "nodeIndex": "DC - KR3 Renovação",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 545,
+            "y": 237
+          },
+          "nodeIndex": "DC - KR2 Canais",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 3
+        }
+      ],
+      "name": "KRs",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    },
+    {
+      "ordinal": 5,
+      "scrollPosition": {
+        "x": 0,
+        "y": 1.0648000158667565
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1054.566,
+            "y": 0
+          },
+          "nodeIndex": "Comissão Receita",
+          "nodeLineageTag": "3ff7c564-207f-437d-a81c-ec77576ecfb6",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 468.51200000000006,
+            "y": 185.00900000000001
+          },
+          "nodeIndex": "Calendário",
+          "nodeLineageTag": "d47ee0fe-8d25-4144-aac9-e616efbba525",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 890.913,
+            "y": 532.107
+          },
+          "nodeIndex": "Produtos",
+          "nodeLineageTag": "345a78d4-26e6-4791-a065-16c09dd9095d",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 54.57099999999997,
+            "y": 483.59399999999994
+          },
+          "nodeIndex": "Emissão Parceiro",
+          "nodeLineageTag": "aa497c46-8fa8-4f30-84a8-71fbecffb4c7",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 0
+          },
+          "nodeIndex": "CMG - EmpresasTipo",
+          "nodeLineageTag": "ccfce174-d8ad-457a-b2e7-138dd5aeb52c",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 4
+        }
+      ],
+      "name": "Balcoes",
+      "zoomValue": 75.13148009015778,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    },
+    {
+      "ordinal": 6,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 579.741,
+            "y": 6.6550000000000011
+          },
+          "nodeIndex": "TabelaVirtualPSAE",
+          "nodeLineageTag": "c8cfe1b4-7bdc-4694-b0a4-e91886dbdaab",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 155.72699999999998,
+            "y": 2.6620000000000026
+          },
+          "nodeIndex": "Emissão",
+          "nodeLineageTag": "fcc6fd21-8a0d-4e1d-9e4e-31f28f866622",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1119.179,
+            "y": 126.445
+          },
+          "nodeIndex": "Comissão Receita",
+          "nodeLineageTag": "3ff7c564-207f-437d-a81c-ec77576ecfb6",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 429.41400000000004
+          },
+          "nodeIndex": "Calendário",
+          "nodeLineageTag": "d47ee0fe-8d25-4144-aac9-e616efbba525",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Emissao - Receita (PSAE)",
+      "zoomValue": 75.13148009015778,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    },
+    {
+      "ordinal": 7,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 666.9783487629395,
+            "y": 0
+          },
+          "nodeIndex": "crossellRFM",
+          "nodeLineageTag": "bf75049f-a1fe-4580-8c4e-cea96fb37f00",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 33.344678762939324,
+            "y": 135.615461
+          },
+          "nodeIndex": "EmissaoRFM",
+          "nodeLineageTag": "13ceb825-a2a2-4d54-acb9-a36cf1dceeda",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 1248.6262547629397,
+            "y": 424.02781
+          },
+          "nodeIndex": "contas",
+          "nodeLineageTag": "47415c2e-7e3d-40d0-801d-88d5062b16b4",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 339.96444376293948,
+            "y": 481.89736800000009
+          },
+          "nodeIndex": "rfm",
+          "nodeLineageTag": "c486e071-b1cf-4cc4-a68f-3b7567813070",
+          "size": {
+            "height": 578.13507699999991,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 868.0648900000001,
+            "y": 816.71064400000012
+          },
+          "nodeIndex": "emails - permissoes",
+          "nodeLineageTag": "0d56d227-a54b-4d79-81ff-78de1b423c65",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 1207.9035267629397,
+            "y": 15.766925999999991
+          },
+          "nodeIndex": "OPs perdidas",
+          "nodeLineageTag": "5da86d66-bf61-4b28-8613-f5dd153452ba",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 8
+        },
+        {
+          "location": {
+            "x": 1246.8618455515934,
+            "y": 843.92732999999987
+          },
+          "nodeIndex": "Produtos ja emitidos",
+          "nodeLineageTag": "f22d43d4-0c51-48ca-811d-a885af21397e",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 587.84115355159349,
+            "y": 305.37278599999996
+          },
+          "nodeIndex": "Produtos Crossell",
+          "nodeLineageTag": "51e6f073-e7f8-4f20-81dc-8740e369609c",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 6
+        }
+      ],
+      "name": "RFV",
+      "zoomValue": 110.00000000000001,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    },
+    {
+      "ordinal": 8,
+      "scrollPosition": {
+        "x": 0,
+        "y": 73.316692690057025
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 919.40753171969357,
+            "y": 748.25698470656175
+          },
+          "nodeIndex": "Hierarquia BB",
+          "nodeLineageTag": "edea85f9-5841-4dbc-b9e3-8cd9d0a03e64",
+          "size": {
+            "height": 206.62394479353213,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 515.11296821574,
+            "y": 0
+          },
+          "nodeIndex": "Base BB",
+          "nodeLineageTag": "fc6a7034-6d6b-43e5-9361-82f8b785fe72",
+          "size": {
+            "height": 306.32040459420847,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 1006.7025687237029,
+            "y": 336.35859595660423
+          },
+          "nodeIndex": "Produtos",
+          "nodeLineageTag": "345a78d4-26e6-4791-a065-16c09dd9095d",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 1045.1703381666046,
+            "y": 0
+          },
+          "nodeIndex": "campanhaBB",
+          "nodeLineageTag": "545f21d0-578e-44b2-9818-b04a7a12d457",
+          "size": {
+            "height": 211.51433568108189,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 0
+          },
+          "nodeIndex": "Calendário",
+          "nodeLineageTag": "d47ee0fe-8d25-4144-aac9-e616efbba525",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 204.48333601680585,
+            "y": 651.69771650753137
+          },
+          "nodeIndex": "Metas",
+          "nodeLineageTag": "7eca6ce6-bed6-402a-be5c-c0f2e2a2b5f3",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 4
+        }
+      ],
+      "name": "BB",
+      "zoomValue": 63.287087723233995,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Emissao",
+  "defaultDiagram": "All tables"
+}
