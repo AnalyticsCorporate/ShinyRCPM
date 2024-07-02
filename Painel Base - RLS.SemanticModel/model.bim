@@ -67472,17 +67472,17 @@
           }
         ],
         "expression": [
-          "let",
-          "    Fonte = Excel.Workbook(Web.Contents(\"https://wizco3.sharepoint.com/sites/AnalyticsCorporate/Documentos%20Compartilhados/Tabelas%20PWBI/HIERARQUIA.xlsx\"), null, true),",
-          "    HierarquiaTot_Sheet = Fonte{[Item=\"HierarquiaTot\",Kind=\"Sheet\"]}[Data],",
-          "    #\"Cabeçalhos Promovidos\" = Table.PromoteHeaders(HierarquiaTot_Sheet, [PromoteAllScalars=true]),",
-          "    #\"Tipo Alterado\" = Table.TransformColumnTypes(#\"Cabeçalhos Promovidos\",{{\"id_usuario\", type text}, {\"email_usuario\", type text}, {\"Username\", type text}, {\"nm_usuario\", type text}, {\"unidade_venda_atual\", type text}, {\"nm_papel\", type text}, {\"cd_regional\", Int64.Type}, {\"nm_regional\", type text}, {\"id_usuario_pai\", type text}, {\"nm_usuario_pai\", type text}, {\"dt_inicio\", type date}, {\"dt_fim\", type date}, {\"Time Comercial\", type text}, {\"Segmento\", type text}, {\"Segmento2022\", type text}}),",
-          "    #\"Erros Removidos\" = Table.RemoveRowsWithErrors(#\"Tipo Alterado\", {\"id_usuario\"}),",
-          "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Erros Removidos\", {\"id_usuario\", \"dt_inicio\", \"dt_fim\"}),",
-          "    #\"Linhas Filtradas\" = Table.SelectRows(#\"Duplicatas Removidas\", each [id_usuario] <> null and [id_usuario] <> \"\"),",
-          "    #\"Linhas Filtradas1\" = Table.SelectRows(#\"Linhas Filtradas\", each [dt_inicio] <> null and [dt_inicio] <> \"\"),",
-          "    #\"Linhas Filtradas2\" = Table.SelectRows(#\"Linhas Filtradas1\", each [dt_fim] <> null and [dt_fim] <> \"\")",
-          "in",
+          "let\r",
+          "    Fonte = Excel.Workbook(Web.Contents(\"https://wizco3.sharepoint.com/sites/AnalyticsCorporate/Documentos%20Compartilhados/Tabelas%20PWBI/HIERARQUIA.xlsx\"), null, true),\r",
+          "    HierarquiaTot_Sheet = Fonte{[Item=\"HierarquiaTot\",Kind=\"Sheet\"]}[Data],\r",
+          "    #\"Cabeçalhos Promovidos\" = Table.PromoteHeaders(HierarquiaTot_Sheet, [PromoteAllScalars=true]),\r",
+          "    #\"Tipo Alterado\" = Table.TransformColumnTypes(#\"Cabeçalhos Promovidos\",{{\"id_usuario\", type text}, {\"email_usuario\", type text}, {\"Username\", type text}, {\"nm_usuario\", type text}, {\"unidade_venda_atual\", type text}, {\"nm_papel\", type text}, {\"cd_regional\", Int64.Type}, {\"nm_regional\", type text}, {\"id_usuario_pai\", type text}, {\"nm_usuario_pai\", type text}, {\"dt_inicio\", type date}, {\"dt_fim\", type date}, {\"Time Comercial\", type text}, {\"Segmento\", type text}, {\"Segmento2022\", type text}}),\r",
+          "    #\"Erros Removidos\" = Table.RemoveRowsWithErrors(#\"Tipo Alterado\", {\"id_usuario\"}),\r",
+          "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Erros Removidos\", {\"id_usuario\", \"dt_inicio\", \"dt_fim\"}),\r",
+          "    #\"Linhas Filtradas\" = Table.SelectRows(#\"Duplicatas Removidas\", each [id_usuario] <> null and [id_usuario] <> \"\"),\r",
+          "    #\"Linhas Filtradas1\" = Table.SelectRows(#\"Linhas Filtradas\", each [dt_inicio] <> null and [dt_inicio] <> \"\"),\r",
+          "    #\"Linhas Filtradas2\" = Table.SelectRows(#\"Linhas Filtradas1\", each [dt_fim] <> null and [dt_fim] <> \"\")\r",
+          "in\r",
           "    #\"Linhas Filtradas2\""
         ],
         "kind": "m",
@@ -67502,22 +67502,22 @@
           }
         ],
         "expression": [
-          "let",
-          "    Fonte = Parquet.Document(AzureStorage.BlobContents(\"https://execmestreprdadl.blob.core.windows.net/storagemaster/DELIVERY/INTELIGENCIA_E_PERFORMANCE_CORPORATE/raw/checkpoint/oportunidadetarefas/ViewOportunidadeTarefas.parquet\"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null]),",
-          "    #\"Colunas Renomeadas\" = Table.RenameColumns(Fonte,{{\"SafeOpportunityID\", \"Safe Opportunity Id\"}, {\"NomeConta\", \"Nome da conta: Nome da conta\"}}),",
-          "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Colunas Renomeadas\", {\"Safe Opportunity Id\"}),",
-          "    #\"Valor Substituído\" = Table.ReplaceValue(#\"Duplicatas Removidas\",\"\",\"Não especificado\",Replacer.ReplaceValue,{\"Assunto\"}),",
-          "    #\"Coluna Duplicada\" = Table.DuplicateColumn(#\"Valor Substituído\", \"Assunto\", \"Assunto - Copiar\"),",
-          "    #\"Personalização Adicionada\" = Table.AddColumn(#\"Coluna Duplicada\", \"Personalizar\", each Text.Trim(Text.Remove([Assunto], {\".\",\"1\",\"2\",\"3\",\"4\",\"5\",\"6\",\"7\",\"8\",\"9\",\"0\"}))),",
-          "    #\"Valor Substituído1\" = Table.ReplaceValue(#\"Personalização Adicionada\",\" Outros\",\"Outros\",Replacer.ReplaceText,{\"Personalizar\"}),",
-          "    #\"Colunas Removidas\" = Table.RemoveColumns(#\"Valor Substituído1\",{\"Assunto\"}),",
-          "    #\"Colunas Renomeadas1\" = Table.RenameColumns(#\"Colunas Removidas\",{{\"Personalizar\", \"Assunto\"}}),",
-          "    #\"Split Column by Delimiter\" = Table.SplitColumn(#\"Colunas Renomeadas1\", \"Assunto - Copiar\", Splitter.SplitTextByEachDelimiter({\" \"}, QuoteStyle.None, false), {\"Assunto.1\", \"Assunto.2\"}),",
-          "    #\"Removed Columns\" = Table.RemoveColumns(#\"Split Column by Delimiter\",{\"Assunto.1\"}),",
-          "    #\"Split Column by Delimiter1\" = Table.SplitColumn(#\"Removed Columns\", \"Assunto.2\", Splitter.SplitTextByEachDelimiter({\"- \"}, QuoteStyle.Csv, false), {\"Assunto.2.1\", \"Assunto.2.2\"}),",
-          "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Split Column by Delimiter1\",{{\"Assunto.2.1\", type text}, {\"Assunto.2.2\", type text}}),",
-          "    #\"Renamed Columns\" = Table.RenameColumns(#\"Changed Type\",{{\"Assunto.2.1\", \"motivo\"}, {\"Assunto.2.2\", \"submotivo\"}})",
-          "in",
+          "let\r",
+          "    Fonte = Parquet.Document(AzureStorage.BlobContents(\"https://execmestreprdadl.blob.core.windows.net/storagemaster/DELIVERY/INTELIGENCIA_E_PERFORMANCE_CORPORATE/raw/checkpoint/oportunidadetarefas/ViewOportunidadeTarefas.parquet\"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null]),\r",
+          "    #\"Colunas Renomeadas\" = Table.RenameColumns(Fonte,{{\"SafeOpportunityID\", \"Safe Opportunity Id\"}, {\"NomeConta\", \"Nome da conta: Nome da conta\"}}),\r",
+          "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Colunas Renomeadas\", {\"Safe Opportunity Id\"}),\r",
+          "    #\"Valor Substituído\" = Table.ReplaceValue(#\"Duplicatas Removidas\",\"\",\"Não especificado\",Replacer.ReplaceValue,{\"Assunto\"}),\r",
+          "    #\"Coluna Duplicada\" = Table.DuplicateColumn(#\"Valor Substituído\", \"Assunto\", \"Assunto - Copiar\"),\r",
+          "    #\"Personalização Adicionada\" = Table.AddColumn(#\"Coluna Duplicada\", \"Personalizar\", each Text.Trim(Text.Remove([Assunto], {\".\",\"1\",\"2\",\"3\",\"4\",\"5\",\"6\",\"7\",\"8\",\"9\",\"0\"}))),\r",
+          "    #\"Valor Substituído1\" = Table.ReplaceValue(#\"Personalização Adicionada\",\" Outros\",\"Outros\",Replacer.ReplaceText,{\"Personalizar\"}),\r",
+          "    #\"Colunas Removidas\" = Table.RemoveColumns(#\"Valor Substituído1\",{\"Assunto\"}),\r",
+          "    #\"Colunas Renomeadas1\" = Table.RenameColumns(#\"Colunas Removidas\",{{\"Personalizar\", \"Assunto\"}}),\r",
+          "    #\"Split Column by Delimiter\" = Table.SplitColumn(#\"Colunas Renomeadas1\", \"Assunto - Copiar\", Splitter.SplitTextByEachDelimiter({\" \"}, QuoteStyle.None, false), {\"Assunto.1\", \"Assunto.2\"}),\r",
+          "    #\"Removed Columns\" = Table.RemoveColumns(#\"Split Column by Delimiter\",{\"Assunto.1\"}),\r",
+          "    #\"Split Column by Delimiter1\" = Table.SplitColumn(#\"Removed Columns\", \"Assunto.2\", Splitter.SplitTextByEachDelimiter({\"- \"}, QuoteStyle.Csv, false), {\"Assunto.2.1\", \"Assunto.2.2\"}),\r",
+          "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Split Column by Delimiter1\",{{\"Assunto.2.1\", type text}, {\"Assunto.2.2\", type text}}),\r",
+          "    #\"Renamed Columns\" = Table.RenameColumns(#\"Changed Type\",{{\"Assunto.2.1\", \"motivo\"}, {\"Assunto.2.2\", \"submotivo\"}})\r",
+          "in\r",
           "    #\"Renamed Columns\""
         ],
         "kind": "m",
@@ -67537,11 +67537,11 @@
           }
         ],
         "expression": [
-          "let",
-          "    Fonte = Parquet.Document(AzureStorage.BlobContents(\"https://execmestreprdadl.blob.core.windows.net/storagemaster/DELIVERY/INTELIGENCIA_E_PERFORMANCE_CORPORATE/raw/checkpoint/oportunidadeproduto/ViewOportunidadeProdutos.parquet\"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null]),",
-          "    #\"Colunas Renomeadas\" = Table.RenameColumns(Fonte,{{\"SafeOpportunityID\", \"Safe Opportunity Id\"}, {\"NomeOportunidade\", \"Nome da oportunidade\"}, {\"SafeAccountID\", \"Safe Account Id\"}, {\"CPFCNPJ\", \"CPF / CNPJ\"}, {\"NomeConta\", \"Nome da conta\"}, {\"ProprietarioOportunidade\", \"Proprietário da oportunidade\"}, {\"DataFechamento\", \"Data de fechamento\"}, {\"ProbabilidadeGanharNegocio\", \"Probabilidade de ganhar negócio\"}, {\"DataCriacaoOportunidade\", \"Data de criação\"}, {\"SafeProductId\", \"Safe Product Id\"}, {\"CodigoProduto\", \"Código do produto\"}, {\"NomeProduto\", \"Nome do produto\"}, {\"ImportanciaSegurada\", \"Importância segurada (R$)\"}, {\"ComissaoEstimada\", \"Comissão Estimada (R$)\"}}),",
-          "    #\"Tipo Alterado\" = Table.TransformColumnTypes(#\"Colunas Renomeadas\",{{\"Data de criação\", type date}})",
-          "in",
+          "let\r",
+          "    Fonte = Parquet.Document(AzureStorage.BlobContents(\"https://execmestreprdadl.blob.core.windows.net/storagemaster/DELIVERY/INTELIGENCIA_E_PERFORMANCE_CORPORATE/raw/checkpoint/oportunidadeproduto/ViewOportunidadeProdutos.parquet\"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null]),\r",
+          "    #\"Colunas Renomeadas\" = Table.RenameColumns(Fonte,{{\"SafeOpportunityID\", \"Safe Opportunity Id\"}, {\"NomeOportunidade\", \"Nome da oportunidade\"}, {\"SafeAccountID\", \"Safe Account Id\"}, {\"CPFCNPJ\", \"CPF / CNPJ\"}, {\"NomeConta\", \"Nome da conta\"}, {\"ProprietarioOportunidade\", \"Proprietário da oportunidade\"}, {\"DataFechamento\", \"Data de fechamento\"}, {\"ProbabilidadeGanharNegocio\", \"Probabilidade de ganhar negócio\"}, {\"DataCriacaoOportunidade\", \"Data de criação\"}, {\"SafeProductId\", \"Safe Product Id\"}, {\"CodigoProduto\", \"Código do produto\"}, {\"NomeProduto\", \"Nome do produto\"}, {\"ImportanciaSegurada\", \"Importância segurada (R$)\"}, {\"ComissaoEstimada\", \"Comissão Estimada (R$)\"}}),\r",
+          "    #\"Tipo Alterado\" = Table.TransformColumnTypes(#\"Colunas Renomeadas\",{{\"Data de criação\", type date}})\r",
+          "in\r",
           "    #\"Tipo Alterado\""
         ],
         "kind": "m",
@@ -67561,14 +67561,14 @@
           }
         ],
         "expression": [
-          "let",
-          "    Fonte = Csv.Document(AzureStorage.BlobContents(\"https://execmestreprdadl.blob.core.windows.net/storagemaster/DELIVERY/INTELIGENCIA_E_PERFORMANCE_CORPORATE/curated/emissao/primeiraemissao.csv\"),[Delimiter=\";\", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.None]),",
-          "    #\"Cabeçalhos Promovidos\" = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),",
-          "    #\"Tipo Alterado\" = Table.TransformColumnTypes(#\"Cabeçalhos Promovidos\",{{\"CNPJGrupoEconomico\", type text}, {\"GrupoEconomico\", type text}, {\"DtPrimeiraEmissao\", type date}}),",
-          "    #\"Linhas Filtradas\" = Table.SelectRows(#\"Tipo Alterado\", each ([CNPJGrupoEconomico] <> \"\") and ([DtPrimeiraEmissao] <> null)),",
-          "    #\"Linhas Classificadas\" = Table.Buffer(Table.Sort(#\"Linhas Filtradas\",{{\"DtPrimeiraEmissao\", Order.Ascending}})),",
-          "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Linhas Classificadas\", {\"CNPJGrupoEconomico\"})",
-          "in",
+          "let\r",
+          "    Fonte = Csv.Document(AzureStorage.BlobContents(\"https://execmestreprdadl.blob.core.windows.net/storagemaster/DELIVERY/INTELIGENCIA_E_PERFORMANCE_CORPORATE/curated/emissao/primeiraemissao.csv\"),[Delimiter=\";\", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.None]),\r",
+          "    #\"Cabeçalhos Promovidos\" = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),\r",
+          "    #\"Tipo Alterado\" = Table.TransformColumnTypes(#\"Cabeçalhos Promovidos\",{{\"CNPJGrupoEconomico\", type text}, {\"GrupoEconomico\", type text}, {\"DtPrimeiraEmissao\", type date}}),\r",
+          "    #\"Linhas Filtradas\" = Table.SelectRows(#\"Tipo Alterado\", each ([CNPJGrupoEconomico] <> \"\") and ([DtPrimeiraEmissao] <> null)),\r",
+          "    #\"Linhas Classificadas\" = Table.Buffer(Table.Sort(#\"Linhas Filtradas\",{{\"DtPrimeiraEmissao\", Order.Ascending}})),\r",
+          "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Linhas Classificadas\", {\"CNPJGrupoEconomico\"})\r",
+          "in\r",
           "    #\"Duplicatas Removidas\""
         ],
         "kind": "m",
@@ -67588,16 +67588,16 @@
           }
         ],
         "expression": [
-          "let",
-          "    Fonte = Excel.Workbook(Web.Contents(\"https://wizco3-my.sharepoint.com/personal/analyticscorporate_wiz_co/Documents/Analytics/Opera%C3%A7%C3%B5es/Altera%C3%A7%C3%B5es%20Renova%C3%A7%C3%A3o.xlsx\"), null, true),",
-          "    Sheet1_Sheet = Fonte{[Item=\"Sheet1\",Kind=\"Sheet\"]}[Data],",
-          "    #\"Cabeçalhos Promovidos\" = Table.PromoteHeaders(Sheet1_Sheet, [PromoteAllScalars=true]),",
-          "    #\"Tipo Alterado\" = Table.TransformColumnTypes(#\"Cabeçalhos Promovidos\",{{\"Apólice\", Int64.Type}, {\"Nº do Pedido SF\", Int64.Type}}),",
-          "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Tipo Alterado\"),",
-          "    #\"Personalização Adicionada\" = Table.AddColumn(#\"Duplicatas Removidas\", \"Renovação Automática\", each \"Renovação Automática\"),",
-          "    #\"Coluna Mesclada Inserida\" = Table.AddColumn(#\"Personalização Adicionada\", \"Pedido\", each Text.End(Text.Combine({\"00000\", Text.From([Nº do Pedido SF], \"pt-BR\")}),8), type text),",
-          "    #\"Colunas Removidas\" = Table.RemoveColumns(#\"Coluna Mesclada Inserida\",{\"Nº do Pedido SF\"})",
-          "in",
+          "let\r",
+          "    Fonte = Excel.Workbook(Web.Contents(\"https://wizco3-my.sharepoint.com/personal/analyticscorporate_wiz_co/Documents/Analytics/Opera%C3%A7%C3%B5es/Altera%C3%A7%C3%B5es%20Renova%C3%A7%C3%A3o.xlsx\"), null, true),\r",
+          "    Sheet1_Sheet = Fonte{[Item=\"Sheet1\",Kind=\"Sheet\"]}[Data],\r",
+          "    #\"Cabeçalhos Promovidos\" = Table.PromoteHeaders(Sheet1_Sheet, [PromoteAllScalars=true]),\r",
+          "    #\"Tipo Alterado\" = Table.TransformColumnTypes(#\"Cabeçalhos Promovidos\",{{\"Apólice\", Int64.Type}, {\"Nº do Pedido SF\", Int64.Type}}),\r",
+          "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Tipo Alterado\"),\r",
+          "    #\"Personalização Adicionada\" = Table.AddColumn(#\"Duplicatas Removidas\", \"Renovação Automática\", each \"Renovação Automática\"),\r",
+          "    #\"Coluna Mesclada Inserida\" = Table.AddColumn(#\"Personalização Adicionada\", \"Pedido\", each Text.End(Text.Combine({\"00000\", Text.From([Nº do Pedido SF], \"pt-BR\")}),8), type text),\r",
+          "    #\"Colunas Removidas\" = Table.RemoveColumns(#\"Coluna Mesclada Inserida\",{\"Nº do Pedido SF\"})\r",
+          "in\r",
           "    #\"Colunas Removidas\""
         ],
         "kind": "m",
@@ -67617,11 +67617,11 @@
           }
         ],
         "expression": [
-          "let",
-          "    Fonte = #\"Hierarquia - Ambos\",",
-          "    #\"Outras Colunas Removidas\" = Table.SelectColumns(Fonte,{\"NrPedidoPai\", \"Duplica?\"}),",
-          "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Outras Colunas Removidas\", {\"NrPedidoPai\"})",
-          "in",
+          "let\r",
+          "    Fonte = #\"Hierarquia - Ambos\",\r",
+          "    #\"Outras Colunas Removidas\" = Table.SelectColumns(Fonte,{\"NrPedidoPai\", \"Duplica?\"}),\r",
+          "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Outras Colunas Removidas\", {\"NrPedidoPai\"})\r",
+          "in\r",
           "    #\"Duplicatas Removidas\""
         ],
         "kind": "m",
@@ -67641,17 +67641,17 @@
           }
         ],
         "expression": [
-          "let",
-          "    Fonte = Excel.Workbook(Web.Contents(\"https://wizco3-my.sharepoint.com/personal/analyticscorporate_wiz_co/Documents/Analytics/Tabelas%20PWBI/metas2021.xlsx\"), null, true),",
-          "    emissao_Sheet = Fonte{[Item=\"emissao\",Kind=\"Sheet\"]}[Data],",
-          "    #\"Cabeçalhos Promovidos1\" = Table.PromoteHeaders(emissao_Sheet, [PromoteAllScalars=true]),",
-          "    #\"Tipo Alterado1\" = Table.TransformColumnTypes(#\"Cabeçalhos Promovidos1\",{{\"Column1\", Int64.Type}, {\"Time Comercial\", type text}, {\"Segmento\", type text}, {\"Grupo de Produto\", type text}, {\"Classe\", type text}, {\"Data\", type date}, {\"Meta\", type number}}),",
-          "    #\"Replaced Value\" = Table.ReplaceValue(#\"Tipo Alterado1\",\"Resp. Civil\",\"Casualidade\",Replacer.ReplaceText,{\"Grupo de Produto\"}),",
-          "    #\"Linhas Filtradas\" = Table.SelectRows(#\"Replaced Value\", each ([Data] <> #datetime(2022, 1, 1, 0, 0, 0))),",
-          "    #\"Colunas Removidas\" = Table.RemoveColumns(#\"Linhas Filtradas\",{\"Column1\"}),",
-          "    #\"Colunas Renomeadas\" = Table.RenameColumns(#\"Colunas Removidas\",{{\"Grupo de Produto\", \"GrupoProduto\"}}),",
-          "    #\"Colunas Reordenadas\" = Table.ReorderColumns(#\"Colunas Renomeadas\",{\"Data\", \"Time Comercial\", \"Segmento\", \"GrupoProduto\", \"Classe\", \"Meta\", \"Grupo de Produto_Pré mudança de Produtos\"})",
-          "in",
+          "let\r",
+          "    Fonte = Excel.Workbook(Web.Contents(\"https://wizco3-my.sharepoint.com/personal/analyticscorporate_wiz_co/Documents/Analytics/Tabelas%20PWBI/metas2021.xlsx\"), null, true),\r",
+          "    emissao_Sheet = Fonte{[Item=\"emissao\",Kind=\"Sheet\"]}[Data],\r",
+          "    #\"Cabeçalhos Promovidos1\" = Table.PromoteHeaders(emissao_Sheet, [PromoteAllScalars=true]),\r",
+          "    #\"Tipo Alterado1\" = Table.TransformColumnTypes(#\"Cabeçalhos Promovidos1\",{{\"Column1\", Int64.Type}, {\"Time Comercial\", type text}, {\"Segmento\", type text}, {\"Grupo de Produto\", type text}, {\"Classe\", type text}, {\"Data\", type date}, {\"Meta\", type number}}),\r",
+          "    #\"Replaced Value\" = Table.ReplaceValue(#\"Tipo Alterado1\",\"Resp. Civil\",\"Casualidade\",Replacer.ReplaceText,{\"Grupo de Produto\"}),\r",
+          "    #\"Linhas Filtradas\" = Table.SelectRows(#\"Replaced Value\", each ([Data] <> #datetime(2022, 1, 1, 0, 0, 0))),\r",
+          "    #\"Colunas Removidas\" = Table.RemoveColumns(#\"Linhas Filtradas\",{\"Column1\"}),\r",
+          "    #\"Colunas Renomeadas\" = Table.RenameColumns(#\"Colunas Removidas\",{{\"Grupo de Produto\", \"GrupoProduto\"}}),\r",
+          "    #\"Colunas Reordenadas\" = Table.ReorderColumns(#\"Colunas Renomeadas\",{\"Data\", \"Time Comercial\", \"Segmento\", \"GrupoProduto\", \"Classe\", \"Meta\", \"Grupo de Produto_Pré mudança de Produtos\"})\r",
+          "in\r",
           "    #\"Colunas Reordenadas\""
         ],
         "kind": "m",
@@ -67671,10 +67671,10 @@
           }
         ],
         "expression": [
-          "let",
-          "    Fonte = #\"METAS2021 -orig\",",
-          "    #\"Outras Colunas Removidas\" = Table.SelectColumns(Fonte,{\"Data\", \"GrupoProduto\", \"Classe\", \"Meta\"})",
-          "in",
+          "let\r",
+          "    Fonte = #\"METAS2021 -orig\",\r",
+          "    #\"Outras Colunas Removidas\" = Table.SelectColumns(Fonte,{\"Data\", \"GrupoProduto\", \"Classe\", \"Meta\"})\r",
+          "in\r",
           "    #\"Outras Colunas Removidas\""
         ],
         "kind": "m",
@@ -67694,20 +67694,20 @@
           }
         ],
         "expression": [
-          "let",
-          "    Fonte = Excel.Workbook(Web.Contents(\"https://wizco3-my.sharepoint.com/personal/analyticscorporate_wiz_co/Documents/Analytics/Tabelas%20PWBI/Metas2022.xlsx\"), null, true),",
-          "    #\"Emissão Produto_Sheet\" = Fonte{[Item=\"Emissão Produto\",Kind=\"Sheet\"]}[Data],",
-          "    #\"Tipo Alterado1\" = Table.TransformColumnTypes(#\"Emissão Produto_Sheet\",{{\"Column1\", type text}, {\"Column2\", type text}, {\"Column3\", type any}, {\"Column4\", type any}, {\"Column5\", type any}, {\"Column6\", type any}, {\"Column7\", type any}, {\"Column8\", type any}, {\"Column9\", type any}, {\"Column10\", type any}, {\"Column11\", type any}, {\"Column12\", type any}, {\"Column13\", type any}, {\"Column14\", type any}}),",
-          "    #\"Outras Colunas Removidas\" = Table.SelectColumns(#\"Tipo Alterado1\",{\"Column1\", \"Column2\", \"Column3\", \"Column4\", \"Column5\", \"Column6\", \"Column7\", \"Column8\", \"Column9\", \"Column10\", \"Column11\", \"Column12\", \"Column13\", \"Column14\"}),",
-          "    #\"Cabeçalhos Promovidos\" = Table.PromoteHeaders(#\"Outras Colunas Removidas\", [PromoteAllScalars=true]),",
-          "    #\"Outras Colunas Não Dinâmicas\" = Table.UnpivotOtherColumns(#\"Cabeçalhos Promovidos\", {\"Grupo de Produto\", \"Classe\"}, \"Atributo\", \"Valor\"),",
-          "    #\"Tipo Alterado\" = Table.TransformColumnTypes(#\"Outras Colunas Não Dinâmicas\",{{\"Valor\", type number}, {\"Atributo\", type date}}),",
-          "    #\"Linhas Filtradas\" = Table.SelectRows(#\"Tipo Alterado\", each true),",
-          "    #\"Texto Limpo\" = Table.TransformColumns(#\"Linhas Filtradas\",{{\"Classe\", Text.Clean, type text}}),",
-          "    #\"Colunas Renomeadas\" = Table.RenameColumns(#\"Texto Limpo\",{{\"Atributo\", \"Data\"}, {\"Valor\", \"Meta\"}, {\"Grupo de Produto\", \"GrupoProduto\"}}),",
-          "    #\"Colunas Reordenadas\" = Table.ReorderColumns(#\"Colunas Renomeadas\",{\"Data\", \"GrupoProduto\", \"Classe\", \"Meta\"}),",
-          "    #\"Texto em Maiúscula\" = Table.TransformColumns(#\"Colunas Reordenadas\",{{\"GrupoProduto\", Text.Upper, type text}})",
-          "in",
+          "let\r",
+          "    Fonte = Excel.Workbook(Web.Contents(\"https://wizco3-my.sharepoint.com/personal/analyticscorporate_wiz_co/Documents/Analytics/Tabelas%20PWBI/Metas2022.xlsx\"), null, true),\r",
+          "    #\"Emissão Produto_Sheet\" = Fonte{[Item=\"Emissão Produto\",Kind=\"Sheet\"]}[Data],\r",
+          "    #\"Tipo Alterado1\" = Table.TransformColumnTypes(#\"Emissão Produto_Sheet\",{{\"Column1\", type text}, {\"Column2\", type text}, {\"Column3\", type any}, {\"Column4\", type any}, {\"Column5\", type any}, {\"Column6\", type any}, {\"Column7\", type any}, {\"Column8\", type any}, {\"Column9\", type any}, {\"Column10\", type any}, {\"Column11\", type any}, {\"Column12\", type any}, {\"Column13\", type any}, {\"Column14\", type any}}),\r",
+          "    #\"Outras Colunas Removidas\" = Table.SelectColumns(#\"Tipo Alterado1\",{\"Column1\", \"Column2\", \"Column3\", \"Column4\", \"Column5\", \"Column6\", \"Column7\", \"Column8\", \"Column9\", \"Column10\", \"Column11\", \"Column12\", \"Column13\", \"Column14\"}),\r",
+          "    #\"Cabeçalhos Promovidos\" = Table.PromoteHeaders(#\"Outras Colunas Removidas\", [PromoteAllScalars=true]),\r",
+          "    #\"Outras Colunas Não Dinâmicas\" = Table.UnpivotOtherColumns(#\"Cabeçalhos Promovidos\", {\"Grupo de Produto\", \"Classe\"}, \"Atributo\", \"Valor\"),\r",
+          "    #\"Tipo Alterado\" = Table.TransformColumnTypes(#\"Outras Colunas Não Dinâmicas\",{{\"Valor\", type number}, {\"Atributo\", type date}}),\r",
+          "    #\"Linhas Filtradas\" = Table.SelectRows(#\"Tipo Alterado\", each true),\r",
+          "    #\"Texto Limpo\" = Table.TransformColumns(#\"Linhas Filtradas\",{{\"Classe\", Text.Clean, type text}}),\r",
+          "    #\"Colunas Renomeadas\" = Table.RenameColumns(#\"Texto Limpo\",{{\"Atributo\", \"Data\"}, {\"Valor\", \"Meta\"}, {\"Grupo de Produto\", \"GrupoProduto\"}}),\r",
+          "    #\"Colunas Reordenadas\" = Table.ReorderColumns(#\"Colunas Renomeadas\",{\"Data\", \"GrupoProduto\", \"Classe\", \"Meta\"}),\r",
+          "    #\"Texto em Maiúscula\" = Table.TransformColumns(#\"Colunas Reordenadas\",{{\"GrupoProduto\", Text.Upper, type text}})\r",
+          "in\r",
           "    #\"Texto em Maiúscula\""
         ],
         "kind": "m",
@@ -67727,12 +67727,12 @@
           }
         ],
         "expression": [
-          "let",
-          "    Fonte = #\"NINJA - contas com dt criação\",",
-          "    #\"Outras Colunas Removidas\" = Table.SelectColumns(Fonte,{\"Nome da conta\"}),",
-          "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Outras Colunas Removidas\"),",
-          "    #\"Colunas Renomeadas\" = Table.RenameColumns(#\"Duplicatas Removidas\",{{\"Nome da conta\", \"NmTomador\"}})",
-          "in",
+          "let\r",
+          "    Fonte = #\"NINJA - contas com dt criação\",\r",
+          "    #\"Outras Colunas Removidas\" = Table.SelectColumns(Fonte,{\"Nome da conta\"}),\r",
+          "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Outras Colunas Removidas\"),\r",
+          "    #\"Colunas Renomeadas\" = Table.RenameColumns(#\"Duplicatas Removidas\",{{\"Nome da conta\", \"NmTomador\"}})\r",
+          "in\r",
           "    #\"Colunas Renomeadas\""
         ],
         "kind": "m",
@@ -67751,16 +67751,16 @@
           }
         ],
         "expression": [
-          "let",
-          "    Fonte = Excel.Workbook(Web.Contents(\"https://wizco3.sharepoint.com/sites/AnalyticsCorporate/Documentos%20Compartilhados/Tabelas%20PWBI/HIERARQUIA.xlsx\"), null, true),",
-          "    HierarquiaTot_Sheet = Fonte{[Item=\"HierarquiaTot\",Kind=\"Sheet\"]}[Data],",
-          "    #\"Cabeçalhos Promovidos\" = Table.PromoteHeaders(HierarquiaTot_Sheet, [PromoteAllScalars=true]),",
-          "    #\"Linhas Classificadas\" = Table.Buffer(Table.Sort(#\"Cabeçalhos Promovidos\",{{\"dt_fim\", Order.Descending}})),",
-          "    #\"Outras Colunas Removidas\" = Table.SelectColumns(#\"Linhas Classificadas\",{\"id_usuario\", \"nm_usuario\",\"Time Comercial\",\"dt_fim\"}),",
-          "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Outras Colunas Removidas\", {\"id_usuario\"}),",
-          "    #\"Colunas Removidas\" = Table.RemoveColumns(#\"Duplicatas Removidas\",{\"dt_fim\"}),",
-          "    #\"Duplicatas Removidas1\" = Table.Distinct(#\"Colunas Removidas\", {\"nm_usuario\"})",
-          "in",
+          "let\r",
+          "    Fonte = Excel.Workbook(Web.Contents(\"https://wizco3.sharepoint.com/sites/AnalyticsCorporate/Documentos%20Compartilhados/Tabelas%20PWBI/HIERARQUIA.xlsx\"), null, true),\r",
+          "    HierarquiaTot_Sheet = Fonte{[Item=\"HierarquiaTot\",Kind=\"Sheet\"]}[Data],\r",
+          "    #\"Cabeçalhos Promovidos\" = Table.PromoteHeaders(HierarquiaTot_Sheet, [PromoteAllScalars=true]),\r",
+          "    #\"Linhas Classificadas\" = Table.Buffer(Table.Sort(#\"Cabeçalhos Promovidos\",{{\"dt_fim\", Order.Descending}})),\r",
+          "    #\"Outras Colunas Removidas\" = Table.SelectColumns(#\"Linhas Classificadas\",{\"id_usuario\", \"nm_usuario\",\"Time Comercial\",\"dt_fim\"}),\r",
+          "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Outras Colunas Removidas\", {\"id_usuario\"}),\r",
+          "    #\"Colunas Removidas\" = Table.RemoveColumns(#\"Duplicatas Removidas\",{\"dt_fim\"}),\r",
+          "    #\"Duplicatas Removidas1\" = Table.Distinct(#\"Colunas Removidas\", {\"nm_usuario\"})\r",
+          "in\r",
           "    #\"Duplicatas Removidas1\""
         ],
         "kind": "m",
@@ -67779,12 +67779,12 @@
           }
         ],
         "expression": [
-          "let",
-          "    Fonte = Seguradoras,",
-          "    #\"Outras Colunas Removidas\" = Table.SelectColumns(Fonte,{\"COMPANY_C\", \"NOME_SEGURADORA_FINAL\", \"CNPJ_FINAL\"}),",
-          "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Outras Colunas Removidas\", {\"COMPANY_C\"}),",
-          "    #\"Linhas Filtradas\" = Table.SelectRows(#\"Duplicatas Removidas\", each ([COMPANY_C] <> null))",
-          "in",
+          "let\r",
+          "    Fonte = Seguradoras,\r",
+          "    #\"Outras Colunas Removidas\" = Table.SelectColumns(Fonte,{\"COMPANY_C\", \"NOME_SEGURADORA_FINAL\", \"CNPJ_FINAL\"}),\r",
+          "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Outras Colunas Removidas\", {\"COMPANY_C\"}),\r",
+          "    #\"Linhas Filtradas\" = Table.SelectRows(#\"Duplicatas Removidas\", each ([COMPANY_C] <> null))\r",
+          "in\r",
           "    #\"Linhas Filtradas\""
         ],
         "kind": "m",
@@ -69074,10 +69074,6 @@
           {
             "name": "PBI_ResultType",
             "value": "Table"
-          },
-          {
-            "name": "PBI_NavigationStepName",
-            "value": "Navegação"
           }
         ],
         "columns": [
@@ -69746,10 +69742,6 @@
           {
             "name": "PBI_ResultType",
             "value": "Table"
-          },
-          {
-            "name": "PBI_NavigationStepName",
-            "value": "Navegação"
           }
         ],
         "changedProperties": [
@@ -69827,7 +69819,7 @@
         "annotations": [
           {
             "name": "PBI_ResultType",
-            "value": "Table"
+            "value": "Exception"
           }
         ],
         "columns": [
@@ -70802,7 +70794,7 @@
               }
             ],
             "dataType": "dateTime",
-            "formatString": "Long Date",
+            "formatString": "Short Date",
             "lineageTag": "03035db4-61f7-4038-b3f6-b9e9fa410dff",
             "sourceColumn": "DtEmissao",
             "summarizeBy": "none"
@@ -71933,7 +71925,7 @@
         "annotations": [
           {
             "name": "PBI_ResultType",
-            "value": "Exception"
+            "value": "Table"
           }
         ],
         "changedProperties": [
@@ -72068,6 +72060,10 @@
           {
             "name": "PBI_ResultType",
             "value": "Table"
+          },
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navegação"
           }
         ],
         "changedProperties": [
@@ -72858,7 +72854,11 @@
         "annotations": [
           {
             "name": "PBI_ResultType",
-            "value": "Exception"
+            "value": "Table"
+          },
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navegação"
           }
         ],
         "columns": [
@@ -74824,6 +74824,10 @@
           {
             "name": "PBI_ResultType",
             "value": "Table"
+          },
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navegação"
           }
         ],
         "columns": [
@@ -74867,7 +74871,7 @@
         "annotations": [
           {
             "name": "PBI_ResultType",
-            "value": "Exception"
+            "value": "Table"
           }
         ],
         "columns": [
@@ -75001,7 +75005,7 @@
         "annotations": [
           {
             "name": "PBI_ResultType",
-            "value": "Exception"
+            "value": "Table"
           }
         ],
         "columns": [
@@ -75329,7 +75333,7 @@
         "annotations": [
           {
             "name": "PBI_ResultType",
-            "value": "Table"
+            "value": "Exception"
           }
         ],
         "columns": [
@@ -76547,7 +76551,7 @@
         "annotations": [
           {
             "name": "PBI_ResultType",
-            "value": "Exception"
+            "value": "Table"
           }
         ],
         "columns": [
@@ -76744,7 +76748,7 @@
         "annotations": [
           {
             "name": "PBI_ResultType",
-            "value": "Exception"
+            "value": "Table"
           }
         ],
         "columns": [
@@ -76867,6 +76871,10 @@
           {
             "name": "PBI_ResultType",
             "value": "Table"
+          },
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navegação"
           }
         ],
         "columns": [
@@ -77887,7 +77895,7 @@
         "annotations": [
           {
             "name": "PBI_ResultType",
-            "value": "Exception"
+            "value": "Table"
           }
         ],
         "columns": [

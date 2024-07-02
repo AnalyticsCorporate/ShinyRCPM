@@ -109,53 +109,6 @@
         "disabled": false,
         "items": [
           {
-            "path": "HierarchySlicer.css",
-            "type": 1
-          },
-          {
-            "path": "HierarchySlicer.js",
-            "type": 0
-          },
-          {
-            "path": "icon.png",
-            "type": 3
-          }
-        ],
-        "name": "HierarchySlicer1458836712039",
-        "type": 0
-      }
-    },
-    {
-      "resourcePackage": {
-        "disabled": false,
-        "items": [
-          {
-            "path": "SimpleWaterfall.pbiviz.json",
-            "type": 5
-          }
-        ],
-        "name": "SimpleWaterfall",
-        "type": 0
-      }
-    },
-    {
-      "resourcePackage": {
-        "disabled": false,
-        "items": [
-          {
-            "path": "summaryTableEBA1E7D9C77B47D0914D7D98B4D120DC.pbiviz.json",
-            "type": 5
-          }
-        ],
-        "name": "summaryTableEBA1E7D9C77B47D0914D7D98B4D120DC",
-        "type": 0
-      }
-    },
-    {
-      "resourcePackage": {
-        "disabled": false,
-        "items": [
-          {
             "path": "Tachometer1474636471549.pbiviz.json",
             "type": 5
           }
@@ -334,6 +287,27 @@
           "width": 1379.48,
           "x": 0.00,
           "y": 35.96,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{}",
+      "displayName": "Página teste",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "a23bc6ed38c63b18954f",
+      "ordinal": 6,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"e3017c254017c4369d8b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":9.955555555555556,\"y\":0,\"z\":0,\"width\":931.5555555555555,\"height\":429.5111111111111,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Emissão.NmSeguradora\"},{\"queryRef\":\"Emissão.NrApolice\"},{\"queryRef\":\"Emissão.DtEmissao\"},{\"queryRef\":\"Sum(Emissão.NovaVlReceitaEsperadaFinal)\"},{\"queryRef\":\"Sum(Emissão.NovaPremioCheio)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"e\",\"Entity\":\"Emissão\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"e\"}},\"Property\":\"NrApolice\"},\"Name\":\"Emissão.NrApolice\",\"NativeReferenceName\":\"NrApolice\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"e\"}},\"Property\":\"DtEmissao\"},\"Name\":\"Emissão.DtEmissao\",\"NativeReferenceName\":\"DtEmissao\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"e\"}},\"Property\":\"NovaVlReceitaEsperadaFinal\"}},\"Function\":0},\"Name\":\"Sum(Emissão.NovaVlReceitaEsperadaFinal)\",\"NativeReferenceName\":\"NovaVlReceitaEsperadaFinal\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"e\"}},\"Property\":\"NovaPremioCheio\"}},\"Function\":0},\"Name\":\"Sum(Emissão.NovaPremioCheio)\",\"NativeReferenceName\":\"NovaPremioCheio\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"e\"}},\"Property\":\"NmSeguradora\"},\"Name\":\"Emissão.NmSeguradora\",\"NativeReferenceName\":\"NmSeguradora\"}]},\"drillFilterOtherVisuals\":true}}",
+          "filters": "[]",
+          "height": 429.51,
+          "width": 931.56,
+          "x": 9.96,
+          "y": 0.00,
           "z": 0.00
         }
       ],
