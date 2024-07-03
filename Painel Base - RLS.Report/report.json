@@ -120,6 +120,27 @@
   ],
   "sections": [
     {
+      "config": "{}",
+      "displayName": "Página 3",
+      "displayOption": 1,
+      "filters": "[{\"name\":\"Filter56340c898d5a64cec76f\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Calendário\"}},\"Property\":\"Ano\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"c\",\"Entity\":\"Calendário\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"c\"}},\"Property\":\"Ano\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"2024L\"}}]]}}}]},\"type\":\"Categorical\",\"howCreated\":1,\"objects\":{}}]",
+      "height": 720.00,
+      "name": "33a97b3303e9f7b4baac",
+      "ordinal": 4,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"a9bca0dbc73a734e5eb2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":500.6222222222222,\"y\":65.42222222222222,\"z\":0,\"width\":280.1777777777778,\"height\":280.1777777777778,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Sum(Emissão.VlReceitaEsperadaFinal)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"e\",\"Entity\":\"Emissão\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"e\"}},\"Property\":\"VlReceitaEsperadaFinal\"}},\"Function\":0},\"Name\":\"Sum(Emissão.VlReceitaEsperadaFinal)\",\"NativeReferenceName\":\"VlReceitaEsperadaFinal\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"e\"}},\"Property\":\"VlReceitaEsperadaFinal\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true}}",
+          "filters": "[]",
+          "height": 280.18,
+          "width": 280.18,
+          "x": 500.62,
+          "y": 65.42,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
       "config": "{\"visibility\":1}",
       "displayName": "Analítico Critérios",
       "displayOption": 1,
