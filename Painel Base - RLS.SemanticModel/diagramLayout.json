@@ -4,8 +4,8 @@
     {
       "ordinal": 0,
       "scrollPosition": {
-        "x": 643.72090184411343,
-        "y": 74.4186046511628
+        "x": 5668.825993528304,
+        "y": 339.08047116908415
       },
       "nodes": [
         {
@@ -72,8 +72,8 @@
         },
         {
           "location": {
-            "x": 3094.8217176704929,
-            "y": 1331.7461847009786
+            "x": 3142.826893861557,
+            "y": 1446.49026437718
           },
           "nodeIndex": "Emissão",
           "nodeLineageTag": "fcc6fd21-8a0d-4e1d-9e4e-31f28f866622",
@@ -283,18 +283,6 @@
         },
         {
           "location": {
-            "x": 7962.9,
-            "y": 98
-          },
-          "nodeIndex": "Clientes",
-          "size": {
-            "height": 104,
-            "width": 234
-          },
-          "zIndex": 35
-        },
-        {
-          "location": {
             "x": 11127.1,
             "y": 0
           },
@@ -307,8 +295,8 @@
         },
         {
           "location": {
-            "x": 3502.4649297629753,
-            "y": 1946.285758828659
+            "x": 3754.199390277091,
+            "y": 1549.3649117854723
           },
           "nodeIndex": "Emissão Hierarquia",
           "nodeLineageTag": "06fb761a-65cf-40ab-adc7-044217ae9de3",
@@ -513,30 +501,6 @@
         },
         {
           "location": {
-            "x": 3379.8951583301896,
-            "y": 384.19152145186945
-          },
-          "nodeIndex": "DC - KR3 Renovação",
-          "size": {
-            "height": 176,
-            "width": 234
-          },
-          "zIndex": 5
-        },
-        {
-          "location": {
-            "x": 15735.094009389848,
-            "y": 515.22971708972227
-          },
-          "nodeIndex": "DC - KR2 Canais",
-          "size": {
-            "height": 152,
-            "width": 234
-          },
-          "zIndex": 6
-        },
-        {
-          "location": {
             "x": 16734.560804234963,
             "y": 1344.0127124338132
           },
@@ -599,18 +563,6 @@
             "width": 234
           },
           "zIndex": 11
-        },
-        {
-          "location": {
-            "x": 18591.1,
-            "y": 1132.5169482651802
-          },
-          "nodeIndex": "TabelaVirtualPSAE",
-          "size": {
-            "height": 200,
-            "width": 234
-          },
-          "zIndex": 12
         },
         {
           "location": {
@@ -731,8 +683,21 @@
         },
         {
           "location": {
-            "x": 21301.703029779073,
-            "y": 12.561732656752781
+            "x": 20913.790717081225,
+            "y": 0
+          },
+          "nodeIndex": "DC - MetaKRs",
+          "nodeLineageTag": "0decf873-be8d-4b8a-a381-d225e3ffd447",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 23057.861019927921,
+            "y": 0
           },
           "nodeIndex": "Base BB",
           "size": {
@@ -743,8 +708,8 @@
         },
         {
           "location": {
-            "x": 20913.790717081225,
-            "y": 87.4382673432472
+            "x": 23445.773332625769,
+            "y": 0
           },
           "nodeIndex": "Hierarquia BB",
           "size": {
@@ -755,20 +720,57 @@
         },
         {
           "location": {
-            "x": 21017.24558616483,
+            "x": 23729.773332625769,
             "y": 0
           },
           "nodeIndex": "campanhaBB",
-          "nodeLineageTag": "545f21d0-578e-44b2-9818-b04a7a12d457",
+          "nodeLineageTag": "57ee94fe-7c30-46a6-a59d-1592902d2a27",
           "size": {
             "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 24013.773332625769,
+            "y": 0
+          },
+          "nodeIndex": "Clientes",
+          "nodeLineageTag": "03b60c3a-6fbc-4d28-8096-9a43f7a7a6aa",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 24297.773332625769,
+            "y": 0
+          },
+          "nodeIndex": "Calendário DtUltimaMod",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 24581.773332625769,
+            "y": 0
+          },
+          "nodeIndex": "Calendário DtCriacaoPedidoSF",
+          "size": {
+            "height": 200,
             "width": 234
           },
           "zIndex": 0
         }
       ],
       "name": "All tables",
-      "zoomValue": 43,
+      "zoomValue": 85.407456555970512,
       "pinKeyFieldsToTop": false,
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,
@@ -777,14 +779,14 @@
     {
       "ordinal": 1,
       "scrollPosition": {
-        "x": 0,
-        "y": 75.053118995520421
+        "x": 979.88004109864949,
+        "y": 74.556089768143792
       },
       "nodes": [
         {
           "location": {
-            "x": 1106.5986728236005,
-            "y": 308.35365871327542
+            "x": 1287.92225494157,
+            "y": 330.05083510874039
           },
           "nodeIndex": "Calendário",
           "nodeLineageTag": "d47ee0fe-8d25-4144-aac9-e616efbba525",
@@ -792,12 +794,12 @@
             "height": 124,
             "width": 234
           },
-          "zIndex": 7
+          "zIndex": 19
         },
         {
           "location": {
-            "x": 1368.108033116059,
-            "y": 846.17077228399319
+            "x": 1497.385730558603,
+            "y": 593.6474300784314
           },
           "nodeIndex": "CAVA",
           "nodeLineageTag": "dfb98764-f150-4bc4-8b49-5823068ed4ee",
@@ -805,7 +807,7 @@
             "height": 124,
             "width": 234
           },
-          "zIndex": 8
+          "zIndex": 9
         },
         {
           "location": {
@@ -818,7 +820,7 @@
             "height": 309.22103669579712,
             "width": 234
           },
-          "zIndex": 9
+          "zIndex": 20
         },
         {
           "location": {
@@ -861,8 +863,8 @@
         },
         {
           "location": {
-            "x": 596.63055085263875,
-            "y": 339.29169089273859
+            "x": 599.16989217259049,
+            "y": 390.37717202621275
           },
           "nodeIndex": "Metas - Times",
           "nodeLineageTag": "dbe7ffba-b4bb-4e38-9c41-cfd04ccfa23f",
@@ -874,8 +876,8 @@
         },
         {
           "location": {
-            "x": 1105.2695961084178,
-            "y": 645.8851405387685
+            "x": 1122.0410049986083,
+            "y": 702.13628504329836
           },
           "nodeIndex": "Produtos",
           "nodeLineageTag": "345a78d4-26e6-4791-a065-16c09dd9095d",
@@ -887,8 +889,8 @@
         },
         {
           "location": {
-            "x": 1946.3608624817134,
-            "y": 358.79222482337781
+            "x": 1933.9982457964836,
+            "y": 422.50724927802355
           },
           "nodeIndex": "Renovacao",
           "nodeLineageTag": "d6529da0-78b4-4580-a219-476ab5602b19",
@@ -913,8 +915,8 @@
         },
         {
           "location": {
-            "x": 307.1171047411093,
-            "y": 655.483853638446
+            "x": 288.58537971399193,
+            "y": 785.20592882826759
           },
           "nodeIndex": "TipoCliente",
           "nodeLineageTag": "113deff6-202b-4501-88b8-38a1ed9fae66",
@@ -948,7 +950,7 @@
             "height": 272,
             "width": 234
           },
-          "zIndex": 5
+          "zIndex": 7
         },
         {
           "location": {
@@ -961,11 +963,11 @@
             "height": 176.6961382261062,
             "width": 234
           },
-          "zIndex": 6
+          "zIndex": 8
         },
         {
           "location": {
-            "x": 63.19342833643185,
+            "x": 202.09551680373323,
             "y": 0
           },
           "nodeIndex": "emails - permissoes",
@@ -974,20 +976,20 @@
             "height": 152,
             "width": 234
           },
-          "zIndex": 3
+          "zIndex": 5
         },
         {
           "location": {
-            "x": 1013.949965417765,
+            "x": 940.770463142019,
             "y": 0
           },
           "nodeIndex": "Emissão Hierarquia",
           "nodeLineageTag": "06fb761a-65cf-40ab-adc7-044217ae9de3",
           "size": {
-            "height": 247.73086355669113,
+            "height": 300,
             "width": 234
           },
-          "zIndex": 4
+          "zIndex": 6
         },
         {
           "location": {
@@ -1000,7 +1002,7 @@
             "height": 104,
             "width": 234
           },
-          "zIndex": 1
+          "zIndex": 3
         },
         {
           "location": {
@@ -1013,11 +1015,11 @@
             "height": 300,
             "width": 256.63812670726406
           },
-          "zIndex": 2
+          "zIndex": 4
         },
         {
           "location": {
-            "x": 676.069257077497,
+            "x": 495.80611363190087,
             "y": 0
           },
           "nodeIndex": "UsuariosEmissao",
@@ -1026,12 +1028,12 @@
             "height": 152,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 1
         },
         {
           "location": {
-            "x": 12.062108409994352,
-            "y": 223.84017858875549
+            "x": 0,
+            "y": 207.75736737542979
           },
           "nodeIndex": "Times Comerciais",
           "nodeLineageTag": "612494d8-57ca-42a8-893e-0450945d57d9",
@@ -1039,11 +1041,37 @@
             "height": 128,
             "width": 234
           },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 2077.776400916664,
+            "y": 59.057223308247814
+          },
+          "nodeIndex": "Calendário DtUltimaMod",
+          "nodeLineageTag": "46c1f025-484f-4b88-9ab3-ca3692770245",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2074.3529302824227,
+            "y": 232.51424474439744
+          },
+          "nodeIndex": "Calendário DtCriacaoPedidoSF",
+          "nodeLineageTag": "1a7ec342-7321-45a6-a9e0-7b21ea385f95",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
           "zIndex": 0
         }
       ],
       "name": "Emissao",
-      "zoomValue": 74.613821183557178,
+      "zoomValue": 105.1557314361429,
       "pinKeyFieldsToTop": false,
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,
@@ -1052,8 +1080,8 @@
     {
       "ordinal": 2,
       "scrollPosition": {
-        "x": 0,
-        "y": 728.77535687452848
+        "x": 129.88594726560325,
+        "y": 402.3640841102773
       },
       "nodes": [
         {
@@ -1084,13 +1112,13 @@
         },
         {
           "location": {
-            "x": 334.53118527392047,
-            "y": 493.9672592628811
+            "x": 316.8836377252241,
+            "y": 587.49926127097183
           },
           "nodeIndex": "NINJA - Oportunidades e produto",
           "nodeLineageTag": "f2a1f6f4-b97e-4624-9961-7cf484dac162",
           "size": {
-            "height": 300,
+            "height": 451.10692629150287,
             "width": 292.61049998777639
           },
           "zIndex": 12
@@ -1136,8 +1164,8 @@
         },
         {
           "location": {
-            "x": 352.94239760196041,
-            "y": 1051.3405642039384
+            "x": 171.26690952131162,
+            "y": 1052.9145946861415
           },
           "nodeIndex": "Hierarquia - Oportunidade",
           "nodeLineageTag": "4324e704-2ad9-4b7e-a1cf-e96680fd911c",
@@ -1162,8 +1190,8 @@
         },
         {
           "location": {
-            "x": 1390.5166685048732,
-            "y": 1085.0153898068468
+            "x": 1265.2190809091292,
+            "y": 1093.839163581195
           },
           "nodeIndex": "Times Comerciais",
           "nodeLineageTag": "612494d8-57ca-42a8-893e-0450945d57d9",
@@ -1201,8 +1229,8 @@
         },
         {
           "location": {
-            "x": 1779.0494069963283,
-            "y": 1144.9377151288152
+            "x": 1920.2297873858995,
+            "y": 1194.3508482651648
           },
           "nodeIndex": "emails - permissoes",
           "nodeLineageTag": "0d56d227-a54b-4d79-81ff-78de1b423c65",
@@ -1240,7 +1268,7 @@
         }
       ],
       "name": "Checkpoint",
-      "zoomValue": 79.860000000000213,
+      "zoomValue": 56.665097359313819,
       "pinKeyFieldsToTop": false,
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,
@@ -1249,14 +1277,14 @@
     {
       "ordinal": 3,
       "scrollPosition": {
-        "x": 279.52255108026691,
+        "x": 390.19480155372457,
         "y": 0
       },
       "nodes": [
         {
           "location": {
-            "x": 1100.4627924765009,
-            "y": 51.091973889431678
+            "x": 1207.9761428501433,
+            "y": 35.358312859142536
           },
           "nodeIndex": "Hierarquia - Ambos",
           "nodeLineageTag": "f426fc81-51b3-4d1e-bc30-0703cb3c914f",
@@ -1333,7 +1361,7 @@
         }
       ],
       "name": "Renovacao",
-      "zoomValue": 60.67489204290132,
+      "zoomValue": 76.2695978825182,
       "pinKeyFieldsToTop": false,
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,
@@ -1344,58 +1372,6 @@
       "scrollPosition": {
         "x": 0,
         "y": 0
-      },
-      "nodes": [
-        {
-          "location": {
-            "x": 198,
-            "y": 0
-          },
-          "nodeIndex": "Calendário",
-          "nodeLineageTag": "d47ee0fe-8d25-4144-aac9-e616efbba525",
-          "size": {
-            "height": 300,
-            "width": 234
-          },
-          "zIndex": 2
-        },
-        {
-          "location": {
-            "x": 0,
-            "y": 368
-          },
-          "nodeIndex": "DC - KR3 Renovação",
-          "size": {
-            "height": 152,
-            "width": 234
-          },
-          "zIndex": 1
-        },
-        {
-          "location": {
-            "x": 545,
-            "y": 237
-          },
-          "nodeIndex": "DC - KR2 Canais",
-          "size": {
-            "height": 152,
-            "width": 234
-          },
-          "zIndex": 3
-        }
-      ],
-      "name": "KRs",
-      "zoomValue": 100,
-      "pinKeyFieldsToTop": false,
-      "showExtraHeaderInfo": false,
-      "hideKeyFieldsWhenCollapsed": false,
-      "tablesLocked": false
-    },
-    {
-      "ordinal": 5,
-      "scrollPosition": {
-        "x": 0,
-        "y": 1.0648000158667565
       },
       "nodes": [
         {
@@ -1472,25 +1448,12 @@
       "tablesLocked": false
     },
     {
-      "ordinal": 6,
+      "ordinal": 5,
       "scrollPosition": {
         "x": 0,
         "y": 0
       },
       "nodes": [
-        {
-          "location": {
-            "x": 579.741,
-            "y": 6.6550000000000011
-          },
-          "nodeIndex": "TabelaVirtualPSAE",
-          "nodeLineageTag": "c8cfe1b4-7bdc-4694-b0a4-e91886dbdaab",
-          "size": {
-            "height": 200,
-            "width": 234
-          },
-          "zIndex": 0
-        },
         {
           "location": {
             "x": 155.72699999999998,
@@ -1506,8 +1469,8 @@
         },
         {
           "location": {
-            "x": 1119.179,
-            "y": 126.445
+            "x": 613.39900000000011,
+            "y": 220.946
           },
           "nodeIndex": "Comissão Receita",
           "nodeLineageTag": "3ff7c564-207f-437d-a81c-ec77576ecfb6",
@@ -1539,10 +1502,10 @@
       "tablesLocked": false
     },
     {
-      "ordinal": 7,
+      "ordinal": 6,
       "scrollPosition": {
         "x": 0,
-        "y": 0
+        "y": 156.99999809265137
       },
       "nodes": [
         {
@@ -1560,11 +1523,24 @@
         },
         {
           "location": {
-            "x": 33.344678762939324,
-            "y": 135.615461
+            "x": 0,
+            "y": 119.671412
           },
           "nodeIndex": "EmissaoRFM",
           "nodeLineageTag": "13ceb825-a2a2-4d54-acb9-a36cf1dceeda",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 869.51220076293953,
+            "y": 463.002152
+          },
+          "nodeIndex": "contas",
+          "nodeLineageTag": "47415c2e-7e3d-40d0-801d-88d5062b16b4",
           "size": {
             "height": 300,
             "width": 234
@@ -1573,34 +1549,21 @@
         },
         {
           "location": {
-            "x": 1248.6262547629397,
-            "y": 424.02781
-          },
-          "nodeIndex": "contas",
-          "nodeLineageTag": "47415c2e-7e3d-40d0-801d-88d5062b16b4",
-          "size": {
-            "height": 300,
-            "width": 234
-          },
-          "zIndex": 3
-        },
-        {
-          "location": {
-            "x": 339.96444376293948,
-            "y": 481.89736800000009
+            "x": 281.50293076293951,
+            "y": 713.971859
           },
           "nodeIndex": "rfm",
           "nodeLineageTag": "c486e071-b1cf-4cc4-a68f-3b7567813070",
           "size": {
-            "height": 578.13507699999991,
+            "height": 300,
             "width": 234
           },
-          "zIndex": 7
+          "zIndex": 9
         },
         {
           "location": {
-            "x": 868.0648900000001,
-            "y": 816.71064400000012
+            "x": 1454.4515810000003,
+            "y": 659.04171500000018
           },
           "nodeIndex": "emails - permissoes",
           "nodeLineageTag": "0d56d227-a54b-4d79-81ff-78de1b423c65",
@@ -1608,12 +1571,12 @@
             "height": 176,
             "width": 234
           },
-          "zIndex": 4
+          "zIndex": 3
         },
         {
           "location": {
-            "x": 1207.9035267629397,
-            "y": 15.766925999999991
+            "x": 1257.5072347629396,
+            "y": 0
           },
           "nodeIndex": "OPs perdidas",
           "nodeLineageTag": "5da86d66-bf61-4b28-8613-f5dd153452ba",
@@ -1621,12 +1584,12 @@
             "height": 272,
             "width": 234
           },
-          "zIndex": 8
+          "zIndex": 4
         },
         {
           "location": {
-            "x": 1246.8618455515934,
-            "y": 843.92732999999987
+            "x": 1020.1020375515934,
+            "y": 866.95762299999978
           },
           "nodeIndex": "Produtos ja emitidos",
           "nodeLineageTag": "f22d43d4-0c51-48ca-811d-a885af21397e",
@@ -1638,8 +1601,8 @@
         },
         {
           "location": {
-            "x": 587.84115355159349,
-            "y": 305.37278599999996
+            "x": 633.90173955159355,
+            "y": 275.25624899999997
           },
           "nodeIndex": "Produtos Crossell",
           "nodeLineageTag": "51e6f073-e7f8-4f20-81dc-8740e369609c",
@@ -1651,78 +1614,65 @@
         }
       ],
       "name": "RFV",
-      "zoomValue": 110.00000000000001,
+      "zoomValue": 80,
       "pinKeyFieldsToTop": false,
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,
       "tablesLocked": false
     },
     {
-      "ordinal": 8,
+      "ordinal": 7,
       "scrollPosition": {
         "x": 0,
-        "y": 73.316692690057025
+        "y": 37.142857142857146
       },
       "nodes": [
         {
           "location": {
-            "x": 919.40753171969357,
-            "y": 748.25698470656175
-          },
-          "nodeIndex": "Hierarquia BB",
-          "nodeLineageTag": "edea85f9-5841-4dbc-b9e3-8cd9d0a03e64",
-          "size": {
-            "height": 206.62394479353213,
-            "width": 234
-          },
-          "zIndex": 1
-        },
-        {
-          "location": {
-            "x": 515.11296821574,
-            "y": 0
+            "x": 444.48571504865379,
+            "y": 10.000000000000004
           },
           "nodeIndex": "Base BB",
-          "nodeLineageTag": "fc6a7034-6d6b-43e5-9361-82f8b785fe72",
+          "nodeLineageTag": "2dabca9d-c238-42b7-a0d7-e7d4da08cd1c",
           "size": {
-            "height": 306.32040459420847,
-            "width": 234
-          },
-          "zIndex": 5
-        },
-        {
-          "location": {
-            "x": 1006.7025687237029,
-            "y": 336.35859595660423
-          },
-          "nodeIndex": "Produtos",
-          "nodeLineageTag": "345a78d4-26e6-4791-a065-16c09dd9095d",
-          "size": {
-            "height": 224,
+            "height": 184.28571428571428,
             "width": 234
           },
           "zIndex": 6
         },
         {
           "location": {
-            "x": 1045.1703381666046,
-            "y": 0
+            "x": 0,
+            "y": 13.142857142857139
           },
-          "nodeIndex": "campanhaBB",
-          "nodeLineageTag": "545f21d0-578e-44b2-9818-b04a7a12d457",
+          "nodeIndex": "Calendário",
+          "nodeLineageTag": "d47ee0fe-8d25-4144-aac9-e616efbba525",
           "size": {
-            "height": 211.51433568108189,
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 995.91428538731191,
+            "y": 285.85714285714272
+          },
+          "nodeIndex": "Hierarquia BB",
+          "nodeLineageTag": "75edf61b-030b-4784-8321-a8efb091ae18",
+          "size": {
+            "height": 272,
             "width": 234
           },
           "zIndex": 2
         },
         {
           "location": {
-            "x": 0,
-            "y": 0
+            "x": 29.714286804199247,
+            "y": 470.71428571428572
           },
-          "nodeIndex": "Calendário",
-          "nodeLineageTag": "d47ee0fe-8d25-4144-aac9-e616efbba525",
+          "nodeIndex": "Metas",
+          "nodeLineageTag": "7eca6ce6-bed6-402a-be5c-c0f2e2a2b5f3",
           "size": {
             "height": 300,
             "width": 234
@@ -1731,26 +1681,39 @@
         },
         {
           "location": {
-            "x": 204.48333601680585,
-            "y": 651.69771650753137
+            "x": 542.0571436200828,
+            "y": 584.57142857142856
           },
-          "nodeIndex": "Metas",
-          "nodeLineageTag": "7eca6ce6-bed6-402a-be5c-c0f2e2a2b5f3",
+          "nodeIndex": "Produtos",
+          "nodeLineageTag": "345a78d4-26e6-4791-a065-16c09dd9095d",
           "size": {
-            "height": 300,
+            "height": 224,
             "width": 234
           },
           "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 984.00000108991344,
+            "y": 0
+          },
+          "nodeIndex": "campanhaBB",
+          "nodeLineageTag": "57ee94fe-7c30-46a6-a59d-1592902d2a27",
+          "size": {
+            "height": 172.85714285714283,
+            "width": 234
+          },
+          "zIndex": 5
         }
       ],
       "name": "BB",
-      "zoomValue": 63.287087723233995,
+      "zoomValue": 70,
       "pinKeyFieldsToTop": false,
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,
       "tablesLocked": false
     }
   ],
-  "selectedDiagram": "Emissao",
+  "selectedDiagram": "All tables",
   "defaultDiagram": "All tables"
 }
