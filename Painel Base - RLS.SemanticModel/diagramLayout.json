@@ -4,13 +4,8 @@
     {
       "ordinal": 0,
       "scrollPosition": {
-<<<<<<< Updated upstream
         "x": 643.72090184411343,
         "y": 74.4186046511628
-=======
-        "x": 3726.3436478892741,
-        "y": 0
->>>>>>> Stashed changes
       },
       "nodes": [
         {
@@ -760,158 +755,20 @@
         },
         {
           "location": {
-<<<<<<< Updated upstream
             "x": 21017.24558616483,
             "y": 0
           },
           "nodeIndex": "campanhaBB",
           "nodeLineageTag": "545f21d0-578e-44b2-9818-b04a7a12d457",
-=======
-            "x": 24013.773332625769,
-            "y": 0
-          },
-          "nodeIndex": "Clientes",
-          "nodeLineageTag": "03b60c3a-6fbc-4d28-8096-9a43f7a7a6aa",
-          "size": {
-            "height": 104,
-            "width": 234
-          },
-          "zIndex": 0
-        },
-        {
-          "location": {
-            "x": 24297.773332625769,
-            "y": 0
-          },
-          "nodeIndex": "Calendário DtUltimaMod",
-          "size": {
-            "height": 200,
-            "width": 234
-          },
-          "zIndex": 0
-        },
-        {
-          "location": {
-            "x": 24581.773332625769,
-            "y": 0
-          },
-          "nodeIndex": "Calendário DtCriacaoPedidoSF",
-          "size": {
-            "height": 200,
-            "width": 234
-          },
-          "zIndex": 0
-        },
-        {
-          "location": {
-            "x": 24956.747064686369,
-            "y": 48
-          },
-          "nodeIndex": "Feriados",
-          "nodeLineageTag": "d417894a-521e-4acc-98e0-a5c84f607409",
-          "size": {
-            "height": 104,
-            "width": 234
-          },
-          "zIndex": 0
-        },
-        {
-          "location": {
-            "x": 25633.915995674462,
-            "y": 50
-          },
-          "nodeIndex": "CocorretorasUnificadas",
-          "size": {
-            "height": 200,
-            "width": 234
-          },
-          "zIndex": 0
-        },
-        {
-          "location": {
-            "x": 26027.084926662552,
-            "y": 86
-          },
-          "nodeIndex": "Id Oportunidade",
-          "nodeLineageTag": "3abefca9-893a-48d8-9c92-fa5e8d34b498",
-          "size": {
-            "height": 128,
-            "width": 234
-          },
-          "zIndex": 0
-        },
-        {
-          "location": {
-            "x": 25240.747064686369,
-            "y": 0
-          },
-          "nodeIndex": "CarteiraBB",
-          "nodeLineageTag": "022f0bb0-239c-484e-8080-2b1b7ac3a142",
->>>>>>> Stashed changes
           "size": {
             "height": 300,
             "width": 234
           },
           "zIndex": 0
-<<<<<<< Updated upstream
         }
       ],
       "name": "All tables",
       "zoomValue": 43,
-=======
-        },
-        {
-          "location": {
-            "x": 26311.084926662552,
-            "y": 0
-          },
-          "nodeIndex": "Time Wiz",
-          "size": {
-            "height": 200,
-            "width": 234
-          },
-          "zIndex": 0
-        },
-        {
-          "location": {
-            "x": 26595.084926662552,
-            "y": 0
-          },
-          "nodeIndex": "Entidade Externa",
-          "size": {
-            "height": 200,
-            "width": 234
-          },
-          "zIndex": 0
-        },
-        {
-          "location": {
-            "x": 26879.084926662552,
-            "y": 0
-          },
-          "nodeIndex": "Canal",
-          "size": {
-            "height": 200,
-            "width": 234
-          },
-          "zIndex": 0
-        },
-        {
-          "location": {
-            "x": 27266.9972393604,
-            "y": 0
-          },
-          "nodeIndex": "TopN",
-          "size": {
-            "height": 200,
-            "width": 234
-          },
-          "zIndex": 0
-        }
-      ],
-      "name": "All tables",
-      "zoomValue": 15.801011485521062,
->>>>>>> Stashed changes
       "pinKeyFieldsToTop": false,
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,
@@ -921,11 +778,7 @@
       "ordinal": 1,
       "scrollPosition": {
         "x": 0,
-<<<<<<< Updated upstream
         "y": 75.053118995520421
-=======
-        "y": 0
->>>>>>> Stashed changes
       },
       "nodes": [
         {
@@ -939,21 +792,12 @@
             "height": 124,
             "width": 234
           },
-<<<<<<< Updated upstream
           "zIndex": 7
         },
         {
           "location": {
             "x": 1368.108033116059,
             "y": 846.17077228399319
-=======
-          "zIndex": 20
-        },
-        {
-          "location": {
-            "x": 1514.3273762053516,
-            "y": 1082.8374481282949
->>>>>>> Stashed changes
           },
           "nodeIndex": "CAVA",
           "nodeLineageTag": "dfb98764-f150-4bc4-8b49-5823068ed4ee",
@@ -961,11 +805,7 @@
             "height": 124,
             "width": 234
           },
-<<<<<<< Updated upstream
           "zIndex": 8
-=======
-          "zIndex": 11
->>>>>>> Stashed changes
         },
         {
           "location": {
@@ -978,11 +818,7 @@
             "height": 309.22103669579712,
             "width": 234
           },
-<<<<<<< Updated upstream
           "zIndex": 9
-=======
-          "zIndex": 21
->>>>>>> Stashed changes
         },
         {
           "location": {
@@ -995,12 +831,12 @@
             "height": 128,
             "width": 234
           },
-          "zIndex": 12
+          "zIndex": 10
         },
         {
           "location": {
-            "x": 2029.5458845370688,
-            "y": 802.45113249848634
+            "x": 1948.3259116553859,
+            "y": 566.34656016801284
           },
           "nodeIndex": "Grupo de Produto",
           "nodeLineageTag": "a51c585b-ae81-4958-ad66-507af925e265",
@@ -1008,7 +844,7 @@
             "height": 104,
             "width": 234
           },
-          "zIndex": 13
+          "zIndex": 11
         },
         {
           "location": {
@@ -1021,35 +857,25 @@
             "height": 200.14642619716096,
             "width": 234
           },
-          "zIndex": 14
+          "zIndex": 12
         },
         {
           "location": {
-<<<<<<< Updated upstream
             "x": 596.63055085263875,
             "y": 339.29169089273859
-=======
-            "x": 1137.48831708607,
-            "y": 237.381409156066
->>>>>>> Stashed changes
           },
           "nodeIndex": "Metas - Times",
           "nodeLineageTag": "dbe7ffba-b4bb-4e38-9c41-cfd04ccfa23f",
           "size": {
-            "height": 433.0087624274035,
+            "height": 183.68233404642353,
             "width": 234
           },
-          "zIndex": 23
+          "zIndex": 13
         },
         {
           "location": {
-<<<<<<< Updated upstream
             "x": 1105.2695961084178,
             "y": 645.8851405387685
-=======
-            "x": 1235.3711997172354,
-            "y": 1117.6803323449317
->>>>>>> Stashed changes
           },
           "nodeIndex": "Produtos",
           "nodeLineageTag": "345a78d4-26e6-4791-a065-16c09dd9095d",
@@ -1057,7 +883,7 @@
             "height": 224.84256442326739,
             "width": 234
           },
-          "zIndex": 15
+          "zIndex": 14
         },
         {
           "location": {
@@ -1070,12 +896,12 @@
             "height": 124,
             "width": 234
           },
-          "zIndex": 19
+          "zIndex": 18
         },
         {
           "location": {
-            "x": 859.576180344702,
-            "y": 755.33357328004718
+            "x": 700.91390773862383,
+            "y": 513.56249121364237
           },
           "nodeIndex": "RenovavelTipo",
           "nodeLineageTag": "ba49d1d5-f731-4cb0-a861-366c5a99351d",
@@ -1083,17 +909,12 @@
             "height": 150.75414974494845,
             "width": 234
           },
-          "zIndex": 18
+          "zIndex": 17
         },
         {
           "location": {
-<<<<<<< Updated upstream
             "x": 307.1171047411093,
             "y": 655.483853638446
-=======
-            "x": 1767.9510376105854,
-            "y": 1306.5248245339531
->>>>>>> Stashed changes
           },
           "nodeIndex": "TipoCliente",
           "nodeLineageTag": "113deff6-202b-4501-88b8-38a1ed9fae66",
@@ -1101,7 +922,7 @@
             "height": 196.03040315947658,
             "width": 234
           },
-          "zIndex": 16
+          "zIndex": 15
         },
         {
           "location": {
@@ -1114,7 +935,7 @@
             "height": 128,
             "width": 234
           },
-          "zIndex": 17
+          "zIndex": 16
         },
         {
           "location": {
@@ -1127,16 +948,12 @@
             "height": 272,
             "width": 234
           },
-<<<<<<< Updated upstream
           "zIndex": 5
-=======
-          "zIndex": 9
->>>>>>> Stashed changes
         },
         {
           "location": {
-            "x": 1979.5684144953684,
-            "y": 969.78789603785378
+            "x": 1960.6800487089308,
+            "y": 741.23867002195539
           },
           "nodeIndex": "Seg CNPJ",
           "nodeLineageTag": "4f4e3a43-4198-4f4c-b1e4-eef69806f51e",
@@ -1144,11 +961,7 @@
             "height": 176.6961382261062,
             "width": 234
           },
-<<<<<<< Updated upstream
           "zIndex": 6
-=======
-          "zIndex": 10
->>>>>>> Stashed changes
         },
         {
           "location": {
@@ -1161,11 +974,7 @@
             "height": 152,
             "width": 234
           },
-<<<<<<< Updated upstream
           "zIndex": 3
-=======
-          "zIndex": 7
->>>>>>> Stashed changes
         },
         {
           "location": {
@@ -1178,11 +987,7 @@
             "height": 247.73086355669113,
             "width": 234
           },
-<<<<<<< Updated upstream
           "zIndex": 4
-=======
-          "zIndex": 8
->>>>>>> Stashed changes
         },
         {
           "location": {
@@ -1195,11 +1000,7 @@
             "height": 104,
             "width": 234
           },
-<<<<<<< Updated upstream
           "zIndex": 1
-=======
-          "zIndex": 5
->>>>>>> Stashed changes
         },
         {
           "location": {
@@ -1212,11 +1013,7 @@
             "height": 300,
             "width": 256.63812670726406
           },
-<<<<<<< Updated upstream
           "zIndex": 2
-=======
-          "zIndex": 6
->>>>>>> Stashed changes
         },
         {
           "location": {
@@ -1229,11 +1026,7 @@
             "height": 152,
             "width": 234
           },
-<<<<<<< Updated upstream
           "zIndex": 0
-=======
-          "zIndex": 4
->>>>>>> Stashed changes
         },
         {
           "location": {
@@ -1246,70 +1039,11 @@
             "height": 128,
             "width": 234
           },
-<<<<<<< Updated upstream
-=======
-          "zIndex": 22
-        },
-        {
-          "location": {
-            "x": 2077.776400916664,
-            "y": 59.057223308247814
-          },
-          "nodeIndex": "Calendário DtUltimaMod",
-          "nodeLineageTag": "46c1f025-484f-4b88-9ab3-ca3692770245",
-          "size": {
-            "height": 176,
-            "width": 234
-          },
-          "zIndex": 1
-        },
-        {
-          "location": {
-            "x": 2074.3529302824227,
-            "y": 232.51424474439744
-          },
-          "nodeIndex": "Calendário DtCriacaoPedidoSF",
-          "nodeLineageTag": "1a7ec342-7321-45a6-a9e0-7b21ea385f95",
-          "size": {
-            "height": 176,
-            "width": 234
-          },
-          "zIndex": 2
-        },
-        {
-          "location": {
-            "x": 1483.5287560791107,
-            "y": 900.32168174647609
-          },
-          "nodeIndex": "CocorretorasUnificadas",
-          "nodeLineageTag": "b3e43e46-ff64-4afd-93ce-3e5e251a70f8",
-          "size": {
-            "height": 152,
-            "width": 234
-          },
-          "zIndex": 3
-        },
-        {
-          "location": {
-            "x": 599.800295208544,
-            "y": 380.98681781823461
-          },
-          "nodeIndex": "Canal",
-          "nodeLineageTag": "d05a1fe4-f77d-46f8-9db3-6fef7ad26cfa",
-          "size": {
-            "height": 200,
-            "width": 234
-          },
->>>>>>> Stashed changes
           "zIndex": 0
         }
       ],
       "name": "Emissao",
-<<<<<<< Updated upstream
       "zoomValue": 74.613821183557178,
-=======
-      "zoomValue": 52.94264264608929,
->>>>>>> Stashed changes
       "pinKeyFieldsToTop": false,
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,
@@ -1319,11 +1053,7 @@
       "ordinal": 2,
       "scrollPosition": {
         "x": 0,
-<<<<<<< Updated upstream
         "y": 728.77535687452848
-=======
-        "y": 172.94596597722446
->>>>>>> Stashed changes
       },
       "nodes": [
         {
@@ -1354,13 +1084,8 @@
         },
         {
           "location": {
-<<<<<<< Updated upstream
             "x": 334.53118527392047,
             "y": 493.9672592628811
-=======
-            "x": 518.06567978036276,
-            "y": 712.796848866716
->>>>>>> Stashed changes
           },
           "nodeIndex": "NINJA - Oportunidades e produto",
           "nodeLineageTag": "f2a1f6f4-b97e-4624-9961-7cf484dac162",
@@ -1512,45 +1237,6 @@
             "width": 234
           },
           "zIndex": 14
-        },
-        {
-          "location": {
-            "x": 628.96391331175641,
-            "y": 305.59932935540769
-          },
-          "nodeIndex": "CAVA",
-          "nodeLineageTag": "dfb98764-f150-4bc4-8b49-5823068ed4ee",
-          "size": {
-            "height": 128,
-            "width": 234
-          },
-          "zIndex": 0
-        },
-        {
-          "location": {
-            "x": 992.15044051752693,
-            "y": 1406.8062963940613
-          },
-          "nodeIndex": "Id Oportunidade",
-          "nodeLineageTag": "3abefca9-893a-48d8-9c92-fa5e8d34b498",
-          "size": {
-            "height": 128,
-            "width": 234
-          },
-          "zIndex": 0
-        },
-        {
-          "location": {
-            "x": 238.95311248556646,
-            "y": 453.48578319908745
-          },
-          "nodeIndex": "Canal",
-          "nodeLineageTag": "d05a1fe4-f77d-46f8-9db3-6fef7ad26cfa",
-          "size": {
-            "height": 200,
-            "width": 234
-          },
-          "zIndex": 0
         }
       ],
       "name": "Checkpoint",
@@ -1563,11 +1249,7 @@
     {
       "ordinal": 3,
       "scrollPosition": {
-<<<<<<< Updated upstream
         "x": 279.52255108026691,
-=======
-        "x": 43.267567833295146,
->>>>>>> Stashed changes
         "y": 0
       },
       "nodes": [
@@ -1625,8 +1307,8 @@
         },
         {
           "location": {
-            "x": 587.13685607560842,
-            "y": 885.24833576796425
+            "x": 418.00000000000006,
+            "y": 393.57142857142856
           },
           "nodeIndex": "Calendário",
           "nodeLineageTag": "d47ee0fe-8d25-4144-aac9-e616efbba525",
@@ -1648,19 +1330,6 @@
             "width": 234
           },
           "zIndex": 6
-        },
-        {
-          "location": {
-            "x": 148.8959889895981,
-            "y": 467.47838183283682
-          },
-          "nodeIndex": "Canal",
-          "nodeLineageTag": "d05a1fe4-f77d-46f8-9db3-6fef7ad26cfa",
-          "size": {
-            "height": 200,
-            "width": 234
-          },
-          "zIndex": 0
         }
       ],
       "name": "Renovacao",
@@ -1992,103 +1661,24 @@
       "ordinal": 8,
       "scrollPosition": {
         "x": 0,
-<<<<<<< Updated upstream
         "y": 73.316692690057025
-=======
-        "y": 0
->>>>>>> Stashed changes
       },
       "nodes": [
         {
           "location": {
-<<<<<<< Updated upstream
             "x": 919.40753171969357,
             "y": 748.25698470656175
-=======
-            "x": 519.90695963390044,
-            "y": 243.44670943052512
->>>>>>> Stashed changes
           },
           "nodeIndex": "Hierarquia BB",
           "nodeLineageTag": "edea85f9-5841-4dbc-b9e3-8cd9d0a03e64",
           "size": {
-<<<<<<< Updated upstream
             "height": 206.62394479353213,
-=======
-            "height": 302.80481291967322,
-            "width": 234
-          },
-          "zIndex": 8
-        },
-        {
-          "location": {
-            "x": 75.4212445852466,
-            "y": 251.97679832947136
-          },
-          "nodeIndex": "Calendário",
-          "nodeLineageTag": "d47ee0fe-8d25-4144-aac9-e616efbba525",
-          "size": {
-            "height": 300,
-            "width": 234
-          },
-          "zIndex": 9
-        },
-        {
-          "location": {
-            "x": 895.4485587250183,
-            "y": 645.8205086405186
-          },
-          "nodeIndex": "Hierarquia BB",
-          "nodeLineageTag": "75edf61b-030b-4784-8321-a8efb091ae18",
-          "size": {
-            "height": 272,
-            "width": 234
-          },
-          "zIndex": 4
-        },
-        {
-          "location": {
-            "x": 523.54386444569468,
-            "y": 666.45037285218757
-          },
-          "nodeIndex": "Metas",
-          "nodeLineageTag": "7eca6ce6-bed6-402a-be5c-c0f2e2a2b5f3",
-          "size": {
-            "height": 300,
-            "width": 234
-          },
-          "zIndex": 5
-        },
-        {
-          "location": {
-            "x": 44.636078141194616,
-            "y": 708.47775896147664
-          },
-          "nodeIndex": "Produtos",
-          "nodeLineageTag": "345a78d4-26e6-4791-a065-16c09dd9095d",
-          "size": {
-            "height": 224,
-            "width": 234
-          },
-          "zIndex": 6
-        },
-        {
-          "location": {
-            "x": 1314.4789684304924,
-            "y": 0
-          },
-          "nodeIndex": "CarteiraBB",
-          "nodeLineageTag": "022f0bb0-239c-484e-8080-2b1b7ac3a142",
-          "size": {
-            "height": 300,
->>>>>>> Stashed changes
             "width": 234
           },
           "zIndex": 1
         },
         {
           "location": {
-<<<<<<< Updated upstream
             "x": 515.11296821574,
             "y": 0
           },
@@ -2122,41 +1712,22 @@
           "nodeLineageTag": "545f21d0-578e-44b2-9818-b04a7a12d457",
           "size": {
             "height": 211.51433568108189,
-=======
-            "x": 1010.2665225780268,
-            "y": 204.61799471686669
-          },
-          "nodeIndex": "Entidade Externa",
-          "nodeLineageTag": "450d859c-028c-4bc6-a041-308c53b3355d",
-          "size": {
-            "height": 104,
->>>>>>> Stashed changes
             "width": 234
           },
-          "zIndex": 2,
-          "expandedHeight": 200
+          "zIndex": 2
         },
         {
           "location": {
-<<<<<<< Updated upstream
             "x": 0,
             "y": 0
           },
           "nodeIndex": "Calendário",
           "nodeLineageTag": "d47ee0fe-8d25-4144-aac9-e616efbba525",
-=======
-            "x": 1385.16971056351,
-            "y": 570.58868734356747
-          },
-          "nodeIndex": "Time Wiz",
-          "nodeLineageTag": "34ab948b-1c95-4f31-9358-1154a1cee495",
->>>>>>> Stashed changes
           "size": {
-            "height": 128,
+            "height": 300,
             "width": 234
           },
           "zIndex": 3
-<<<<<<< Updated upstream
         },
         {
           "location": {
@@ -2174,12 +1745,6 @@
       ],
       "name": "BB",
       "zoomValue": 63.287087723233995,
-=======
-        }
-      ],
-      "name": "BB",
-      "zoomValue": 55.687227426389839,
->>>>>>> Stashed changes
       "pinKeyFieldsToTop": false,
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,
