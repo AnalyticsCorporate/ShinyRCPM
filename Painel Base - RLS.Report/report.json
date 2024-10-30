@@ -109,53 +109,6 @@
         "disabled": false,
         "items": [
           {
-            "path": "HierarchySlicer.css",
-            "type": 1
-          },
-          {
-            "path": "HierarchySlicer.js",
-            "type": 0
-          },
-          {
-            "path": "icon.png",
-            "type": 3
-          }
-        ],
-        "name": "HierarchySlicer1458836712039",
-        "type": 0
-      }
-    },
-    {
-      "resourcePackage": {
-        "disabled": false,
-        "items": [
-          {
-            "path": "SimpleWaterfall.pbiviz.json",
-            "type": 5
-          }
-        ],
-        "name": "SimpleWaterfall",
-        "type": 0
-      }
-    },
-    {
-      "resourcePackage": {
-        "disabled": false,
-        "items": [
-          {
-            "path": "summaryTableEBA1E7D9C77B47D0914D7D98B4D120DC.pbiviz.json",
-            "type": 5
-          }
-        ],
-        "name": "summaryTableEBA1E7D9C77B47D0914D7D98B4D120DC",
-        "type": 0
-      }
-    },
-    {
-      "resourcePackage": {
-        "disabled": false,
-        "items": [
-          {
             "path": "Tachometer1474636471549.pbiviz.json",
             "type": 5
           }

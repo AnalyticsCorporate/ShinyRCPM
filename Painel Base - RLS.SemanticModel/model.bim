@@ -60630,7 +60630,7 @@
         "annotations": [
           {
             "name": "PBI_QueryGroupOrder",
-            "value": "8"
+            "value": "11"
           }
         ],
         "folder": "Painel RFV"
@@ -64179,6 +64179,19 @@
             "lineageTag": "616010e1-d36d-493c-9045-28d7dac389b8",
             "sourceColumn": "PercEquipeOportunidade",
             "summarizeBy": "sum"
+          },
+          {
+            "name": "NrPedido - Copiar",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "929a9b16-a6a3-4f33-8e8c-92d1a74929db",
+            "sourceColumn": "NrPedido - Copiar",
+            "summarizeBy": "none"
           }
         ],
         "lineageTag": "fcc6fd21-8a0d-4e1d-9e4e-31f28f866622",
@@ -64324,6 +64337,11 @@
             ],
             "formatString": "\"R$\"\\ #,0.00;-\"R$\"\\ #,0.00;\"R$\"\\ #,0.00",
             "lineageTag": "7969cc41-89a8-467d-92da-22a1998e337a"
+          },
+          {
+            "name": "zMedida1",
+            "expression": "\"teste1\"",
+            "lineageTag": "d6967d77-3279-4bbe-8c4d-33bbd7f0a433"
           }
         ],
         "partitions": [
@@ -64352,9 +64370,10 @@
                 "    #\"Tipo Alterado1\" = Table.TransformColumnTypes(#\"Valor Substituído4\",{{\"%Cocorretor1\", type number}, {\"%Cocorretor2\", type number}}),",
                 "    #\"Valor Substituído5\" = Table.ReplaceValue(#\"Tipo Alterado1\",\"\",null,Replacer.ReplaceValue,{\"Cocorretor\", \"Cocorretor1\", \"Cocorretor2\"}),",
                 "    #\"Valor Substituído6\" = Table.ReplaceValue(#\"Valor Substituído5\",\"\",\"Não se aplica\",Replacer.ReplaceValue,{\"TipoNegociacao\"}),",
-                "    #\"Valor Substituído7\" = Table.ReplaceValue(#\"Valor Substituído6\",null,\"Não se aplica\",Replacer.ReplaceValue,{\"TipoNegociacao\"})",
+                "    #\"Valor Substituído7\" = Table.ReplaceValue(#\"Valor Substituído6\",null,\"Não se aplica\",Replacer.ReplaceValue,{\"TipoNegociacao\"}),",
+                "    #\"Coluna Duplicada1\" = Table.DuplicateColumn(#\"Valor Substituído7\", \"NrPedido\", \"NrPedido - Copiar\")",
                 "in",
-                "    #\"Valor Substituído7\""
+                "    #\"Coluna Duplicada1\""
               ],
               "type": "m"
             }
@@ -71867,6 +71886,19 @@
             "lineageTag": "362aa01f-2896-4086-96f3-089a2103c6f1",
             "sourceColumn": "PercEquipeOportunidade",
             "summarizeBy": "sum"
+          },
+          {
+            "name": "NrPedido - Copiar",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "eae6e7c5-090c-47e1-b731-25161f2e0e9b",
+            "sourceColumn": "NrPedido - Copiar",
+            "summarizeBy": "none"
           }
         ],
         "lineageTag": "aa497c46-8fa8-4f30-84a8-71fbecffb4c7",
@@ -73683,7 +73715,7 @@
         "annotations": [
           {
             "name": "PBI_ResultType",
-            "value": "Exception"
+            "value": "Table"
           },
           {
             "name": "PBI_NavigationStepName",
@@ -73984,6 +74016,36 @@
             "lineageTag": "3ab28788-e226-46dd-bc32-9704eef64ce2",
             "sourceColumn": "%Cocorretor2",
             "summarizeBy": "sum"
+          },
+          {
+            "name": "PercEquipeOportunidade",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isGeneralNumber\":true}"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "d7556add-2405-4401-a74e-1c1d34e62550",
+            "sourceColumn": "PercEquipeOportunidade",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "NrPedido - Copiar",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "a66957cb-bd65-49e2-a642-00113c5731b9",
+            "sourceColumn": "NrPedido - Copiar",
+            "summarizeBy": "none"
           }
         ],
         "excludeFromModelRefresh": true,
@@ -75522,7 +75584,7 @@
         "annotations": [
           {
             "name": "PBI_ResultType",
-            "value": "Exception"
+            "value": "Table"
           },
           {
             "name": "PBI_NavigationStepName",
@@ -76340,6 +76402,13 @@
           }
         ],
         "lineageTag": "022f0bb0-239c-484e-8080-2b1b7ac3a142",
+        "measures": [
+          {
+            "name": "zMedida2",
+            "expression": "\"teste2\"",
+            "lineageTag": "4bf91fbe-9ce8-4473-a5b9-42f905036c64"
+          }
+        ],
         "partitions": [
           {
             "name": "CarteiraBB",
