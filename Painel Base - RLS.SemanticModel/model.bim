@@ -61291,6 +61291,15 @@
         "fromTable": "Base BB",
         "toColumn": "IDVetor",
         "toTable": "Hierarquia BB"
+      },
+      {
+        "name": "952bdfe7-66c3-448f-3032-d13aaf706323",
+        "crossFilteringBehavior": "bothDirections",
+        "fromCardinality": "one",
+        "fromColumn": "Indicador",
+        "fromTable": "DC - IndicadorMedidasDesempenho",
+        "toColumn": "Indicador",
+        "toTable": "DC - SelectAcumuladoMensal"
       }
     ],
     "roles": [
@@ -64179,6 +64188,19 @@
             "lineageTag": "616010e1-d36d-493c-9045-28d7dac389b8",
             "sourceColumn": "PercEquipeOportunidade",
             "summarizeBy": "sum"
+          },
+          {
+            "name": "NmSeguradora - Copiar",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "e97887e7-84ee-4dcc-872a-3bf583396f51",
+            "sourceColumn": "NmSeguradora - Copiar",
+            "summarizeBy": "none"
           }
         ],
         "lineageTag": "fcc6fd21-8a0d-4e1d-9e4e-31f28f866622",
@@ -64352,9 +64374,10 @@
                 "    #\"Tipo Alterado1\" = Table.TransformColumnTypes(#\"Valor Substituído4\",{{\"%Cocorretor1\", type number}, {\"%Cocorretor2\", type number}}),",
                 "    #\"Valor Substituído5\" = Table.ReplaceValue(#\"Tipo Alterado1\",\"\",null,Replacer.ReplaceValue,{\"Cocorretor\", \"Cocorretor1\", \"Cocorretor2\"}),",
                 "    #\"Valor Substituído6\" = Table.ReplaceValue(#\"Valor Substituído5\",\"\",\"Não se aplica\",Replacer.ReplaceValue,{\"TipoNegociacao\"}),",
-                "    #\"Valor Substituído7\" = Table.ReplaceValue(#\"Valor Substituído6\",null,\"Não se aplica\",Replacer.ReplaceValue,{\"TipoNegociacao\"})",
+                "    #\"Valor Substituído7\" = Table.ReplaceValue(#\"Valor Substituído6\",null,\"Não se aplica\",Replacer.ReplaceValue,{\"TipoNegociacao\"}),",
+                "    #\"Coluna Duplicada1\" = Table.DuplicateColumn(#\"Valor Substituído7\", \"NmSeguradora\", \"NmSeguradora - Copiar\")",
                 "in",
-                "    #\"Valor Substituído7\""
+                "    #\"Coluna Duplicada1\""
               ],
               "type": "m"
             }
@@ -66613,7 +66636,7 @@
             "formatString": "0",
             "lineageTag": "5d6df8af-c803-40a3-af22-b10854271ead",
             "sourceColumn": "Indicador",
-            "summarizeBy": "sum"
+            "summarizeBy": "none"
           },
           {
             "name": "Medidas",
@@ -71867,6 +71890,19 @@
             "lineageTag": "362aa01f-2896-4086-96f3-089a2103c6f1",
             "sourceColumn": "PercEquipeOportunidade",
             "summarizeBy": "sum"
+          },
+          {
+            "name": "NmSeguradora - Copiar",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "fd3919f8-b1ad-40b9-aa38-a92357afd404",
+            "sourceColumn": "NmSeguradora - Copiar",
+            "summarizeBy": "none"
           }
         ],
         "lineageTag": "aa497c46-8fa8-4f30-84a8-71fbecffb4c7",
@@ -73683,7 +73719,7 @@
         "annotations": [
           {
             "name": "PBI_ResultType",
-            "value": "Exception"
+            "value": "Table"
           },
           {
             "name": "PBI_NavigationStepName",
@@ -73984,6 +74020,36 @@
             "lineageTag": "3ab28788-e226-46dd-bc32-9704eef64ce2",
             "sourceColumn": "%Cocorretor2",
             "summarizeBy": "sum"
+          },
+          {
+            "name": "PercEquipeOportunidade",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isGeneralNumber\":true}"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "fdfecad2-6471-4806-bed5-f5d7c8dc4ed1",
+            "sourceColumn": "PercEquipeOportunidade",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "NmSeguradora - Copiar",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "6be974ab-2d41-4b8a-b70d-dc59a9d00305",
+            "sourceColumn": "NmSeguradora - Copiar",
+            "summarizeBy": "none"
           }
         ],
         "excludeFromModelRefresh": true,
@@ -75522,7 +75588,7 @@
         "annotations": [
           {
             "name": "PBI_ResultType",
-            "value": "Exception"
+            "value": "Table"
           },
           {
             "name": "PBI_NavigationStepName",

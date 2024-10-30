@@ -1192,8 +1192,8 @@
     {
       "ordinal": 2,
       "scrollPosition": {
-        "x": 0,
-        "y": 222.3590991135743
+        "x": 265.41910436118525,
+        "y": 362.8335883724057
       },
       "nodes": [
         {
@@ -1903,8 +1903,62 @@
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,
       "tablesLocked": false
+    },
+    {
+      "ordinal": 8,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 439.20000076293945,
+            "y": 198
+          },
+          "nodeIndex": "DC - MetaKRs",
+          "nodeLineageTag": "0decf873-be8d-4b8a-a381-d225e3ffd447",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 58.200000762939453,
+            "y": 159
+          },
+          "nodeIndex": "DC - SelectAcumuladoMensal",
+          "nodeLineageTag": "471ae580-d0fd-4a77-ae6b-e1967244d40c",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 120.20000076293945,
+            "y": 350
+          },
+          "nodeIndex": "DC - IndicadorMedidasDesempenho",
+          "nodeLineageTag": "83f69de3-ceec-4968-8d98-9c71f2c3aeb7",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Layout 1",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
     }
   ],
-  "selectedDiagram": "Checkpoint",
+  "selectedDiagram": "Layout 1",
   "defaultDiagram": "All tables"
 }
