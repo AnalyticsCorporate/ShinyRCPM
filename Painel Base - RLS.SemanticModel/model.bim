@@ -64324,6 +64324,11 @@
             ],
             "formatString": "\"R$\"\\ #,0.00;-\"R$\"\\ #,0.00;\"R$\"\\ #,0.00",
             "lineageTag": "7969cc41-89a8-467d-92da-22a1998e337a"
+          },
+          {
+            "name": "zMedida1",
+            "expression": "\"teste1\"",
+            "lineageTag": "d6967d77-3279-4bbe-8c4d-33bbd7f0a433"
           }
         ],
         "partitions": [
