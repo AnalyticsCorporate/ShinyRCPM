@@ -76399,6 +76399,23 @@
             "lineageTag": "8cfc48ed-5e61-44fb-b4cb-8c7e39f3d6a0",
             "sourceColumn": "Ano24 - Meta Wiz",
             "summarizeBy": "sum"
+          },
+          {
+            "name": "Meta 1° Semestre - Copiar",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "PBI_FormatHint",
+                "value": "{\"isGeneralNumber\":true}"
+              }
+            ],
+            "dataType": "double",
+            "lineageTag": "c4f7fb2c-ed77-4607-9765-21d95cb48380",
+            "sourceColumn": "Meta 1° Semestre - Copiar",
+            "summarizeBy": "sum"
           }
         ],
         "lineageTag": "022f0bb0-239c-484e-8080-2b1b7ac3a142",
@@ -76421,9 +76438,10 @@
                 "    #\"Atacado - Officers_Sheet\" = Fonte{[Item=\"Officers\",Kind=\"Sheet\"]}[Data],",
                 "    #\"Cabeçalhos Promovidos\" = Table.PromoteHeaders(#\"Atacado - Officers_Sheet\", [PromoteAllScalars=true]),",
                 "    #\"Tipo Alterado\" = Table.TransformColumnTypes(#\"Cabeçalhos Promovidos\",{{\"Diretoria - Nome\", type text}, {\"Super - Código\", Int64.Type}, {\"Super - Nome\", type text}, {\"Regional - Código\", type any}, {\"Regional - Nome\", type text}, {\"Agência - Código\", Int64.Type}, {\"Agência - Nome\", type text}, {\"Carteira - Código\", Int64.Type}, {\"Carteira - Tipo\", type text}, {\"Agência & Carteira\", type text}, {\"Colaborador BB - Nome\", type text}, {\"Consultor Wiz - Equipe\", type text}, {\"Consultor Wiz - Nome\", type text}, {\"Conta SF - Nome\", type text}, {\"Conta SF - Id\", type text}, {\"Contato SF - Id\", type text}, {\"Colaborador BB - Função\", type text}, {\"Colaborador BB - Alteração\", type text}, {\"Colaborador BB Anterior - Nome\", type text}, {\"Região\", type text}, {\"UF\", type text}, {\"Município\", type text}, {\"Qtde Grupos\", Int64.Type}, {\"Qtde Clientes\", Int64.Type}, {\"Crédito (MM)\", Int64.Type}, {\"Real 1° Semestre\", type number}, {\"Meta 1° Semestre\", type number}, {\"Ano24 - Meta Wiz\", type number}}),",
-                "    #\"Outras Colunas Removidas\" = Table.SelectColumns(#\"Tipo Alterado\",{\"Meta 1° Semestre\", \"Real 1° Semestre\", \"Ano24 - Meta Wiz\", \"Crédito (MM)\", \"Qtde Clientes\", \"Qtde Grupos\", \"Município\", \"UF\", \"Região\", \"Conta SF - Id\", \"Conta SF - Nome\", \"Consultor Wiz - Nome\", \"Consultor Wiz - Equipe\", \"Colaborador BB - Nome\", \"Carteira - Tipo\", \"Carteira - Código\", \"Agência - Nome\", \"Agência - Código\", \"Regional - Nome\", \"Regional - Código\", \"Super - Nome\", \"Super - Código\", \"Diretoria - Nome\"})",
+                "    #\"Outras Colunas Removidas\" = Table.SelectColumns(#\"Tipo Alterado\",{\"Meta 1° Semestre\", \"Real 1° Semestre\", \"Ano24 - Meta Wiz\", \"Crédito (MM)\", \"Qtde Clientes\", \"Qtde Grupos\", \"Município\", \"UF\", \"Região\", \"Conta SF - Id\", \"Conta SF - Nome\", \"Consultor Wiz - Nome\", \"Consultor Wiz - Equipe\", \"Colaborador BB - Nome\", \"Carteira - Tipo\", \"Carteira - Código\", \"Agência - Nome\", \"Agência - Código\", \"Regional - Nome\", \"Regional - Código\", \"Super - Nome\", \"Super - Código\", \"Diretoria - Nome\"}),",
+                "    #\"Coluna Duplicada\" = Table.DuplicateColumn(#\"Outras Colunas Removidas\", \"Meta 1° Semestre\", \"Meta 1° Semestre - Copiar\")",
                 "in",
-                "    #\"Outras Colunas Removidas\""
+                "    #\"Coluna Duplicada\""
               ],
               "type": "m"
             }
