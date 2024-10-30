@@ -76340,6 +76340,13 @@
           }
         ],
         "lineageTag": "022f0bb0-239c-484e-8080-2b1b7ac3a142",
+        "measures": [
+          {
+            "name": "zMedida2",
+            "expression": "\"teste2\"",
+            "lineageTag": "4bf91fbe-9ce8-4473-a5b9-42f905036c64"
+          }
+        ],
         "partitions": [
           {
             "name": "CarteiraBB",
