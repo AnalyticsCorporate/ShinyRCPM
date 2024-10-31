@@ -60630,7 +60630,7 @@
         "annotations": [
           {
             "name": "PBI_QueryGroupOrder",
-            "value": "11"
+            "value": "8"
           }
         ],
         "folder": "Painel RFV"
@@ -64190,11 +64190,7 @@
             "summarizeBy": "sum"
           },
           {
-<<<<<<< HEAD
             "name": "NmSeguradora - Copiar",
-=======
-            "name": "NrPedido - Copiar",
->>>>>>> main
             "annotations": [
               {
                 "name": "SummarizationSetBy",
@@ -64202,26 +64198,8 @@
               }
             ],
             "dataType": "string",
-<<<<<<< HEAD
             "lineageTag": "e97887e7-84ee-4dcc-872a-3bf583396f51",
             "sourceColumn": "NmSeguradora - Copiar",
-=======
-            "lineageTag": "929a9b16-a6a3-4f33-8e8c-92d1a74929db",
-            "sourceColumn": "NrPedido - Copiar",
-            "summarizeBy": "none"
-          },
-          {
-            "name": "NrApolice - Copiar",
-            "annotations": [
-              {
-                "name": "SummarizationSetBy",
-                "value": "Automatic"
-              }
-            ],
-            "dataType": "string",
-            "lineageTag": "e4ed871f-0770-4128-b3ce-1fe1302b05d1",
-            "sourceColumn": "NrApolice - Copiar",
->>>>>>> main
             "summarizeBy": "none"
           }
         ],
@@ -64368,11 +64346,6 @@
             ],
             "formatString": "\"R$\"\\ #,0.00;-\"R$\"\\ #,0.00;\"R$\"\\ #,0.00",
             "lineageTag": "7969cc41-89a8-467d-92da-22a1998e337a"
-          },
-          {
-            "name": "zMedida1",
-            "expression": "\"teste1\"",
-            "lineageTag": "d6967d77-3279-4bbe-8c4d-33bbd7f0a433"
           }
         ],
         "partitions": [
@@ -64402,16 +64375,9 @@
                 "    #\"Valor Substituído5\" = Table.ReplaceValue(#\"Tipo Alterado1\",\"\",null,Replacer.ReplaceValue,{\"Cocorretor\", \"Cocorretor1\", \"Cocorretor2\"}),",
                 "    #\"Valor Substituído6\" = Table.ReplaceValue(#\"Valor Substituído5\",\"\",\"Não se aplica\",Replacer.ReplaceValue,{\"TipoNegociacao\"}),",
                 "    #\"Valor Substituído7\" = Table.ReplaceValue(#\"Valor Substituído6\",null,\"Não se aplica\",Replacer.ReplaceValue,{\"TipoNegociacao\"}),",
-<<<<<<< HEAD
                 "    #\"Coluna Duplicada1\" = Table.DuplicateColumn(#\"Valor Substituído7\", \"NmSeguradora\", \"NmSeguradora - Copiar\")",
                 "in",
                 "    #\"Coluna Duplicada1\""
-=======
-                "    #\"Coluna Duplicada1\" = Table.DuplicateColumn(#\"Valor Substituído7\", \"NrPedido\", \"NrPedido - Copiar\"),",
-                "    #\"Coluna Duplicada2\" = Table.DuplicateColumn(#\"Coluna Duplicada1\", \"NrApolice\", \"NrApolice - Copiar\")",
-                "in",
-                "    #\"Coluna Duplicada2\""
->>>>>>> main
               ],
               "type": "m"
             }
@@ -71926,11 +71892,7 @@
             "summarizeBy": "sum"
           },
           {
-<<<<<<< HEAD
             "name": "NmSeguradora - Copiar",
-=======
-            "name": "NrPedido - Copiar",
->>>>>>> main
             "annotations": [
               {
                 "name": "SummarizationSetBy",
@@ -71938,26 +71900,8 @@
               }
             ],
             "dataType": "string",
-<<<<<<< HEAD
             "lineageTag": "fd3919f8-b1ad-40b9-aa38-a92357afd404",
             "sourceColumn": "NmSeguradora - Copiar",
-=======
-            "lineageTag": "eae6e7c5-090c-47e1-b731-25161f2e0e9b",
-            "sourceColumn": "NrPedido - Copiar",
-            "summarizeBy": "none"
-          },
-          {
-            "name": "NrApolice - Copiar",
-            "annotations": [
-              {
-                "name": "SummarizationSetBy",
-                "value": "Automatic"
-              }
-            ],
-            "dataType": "string",
-            "lineageTag": "71f66319-f00d-4ba3-b824-002b13c6a93d",
-            "sourceColumn": "NrApolice - Copiar",
->>>>>>> main
             "summarizeBy": "none"
           }
         ],
@@ -73551,7 +73495,7 @@
         "annotations": [
           {
             "name": "PBI_ResultType",
-            "value": "Exception"
+            "value": "Table"
           },
           {
             "name": "PBI_NavigationStepName",
@@ -73693,10 +73637,6 @@
           {
             "name": "PBI_ResultType",
             "value": "Table"
-          },
-          {
-            "name": "PBI_NavigationStepName",
-            "value": "Navegação"
           }
         ],
         "columns": [
@@ -74094,20 +74034,12 @@
               }
             ],
             "dataType": "double",
-<<<<<<< HEAD
             "lineageTag": "fdfecad2-6471-4806-bed5-f5d7c8dc4ed1",
-=======
-            "lineageTag": "d7556add-2405-4401-a74e-1c1d34e62550",
->>>>>>> main
             "sourceColumn": "PercEquipeOportunidade",
             "summarizeBy": "sum"
           },
           {
-<<<<<<< HEAD
             "name": "NmSeguradora - Copiar",
-=======
-            "name": "NrPedido - Copiar",
->>>>>>> main
             "annotations": [
               {
                 "name": "SummarizationSetBy",
@@ -74115,26 +74047,8 @@
               }
             ],
             "dataType": "string",
-<<<<<<< HEAD
             "lineageTag": "6be974ab-2d41-4b8a-b70d-dc59a9d00305",
             "sourceColumn": "NmSeguradora - Copiar",
-=======
-            "lineageTag": "a66957cb-bd65-49e2-a642-00113c5731b9",
-            "sourceColumn": "NrPedido - Copiar",
-            "summarizeBy": "none"
-          },
-          {
-            "name": "NrApolice - Copiar",
-            "annotations": [
-              {
-                "name": "SummarizationSetBy",
-                "value": "Automatic"
-              }
-            ],
-            "dataType": "string",
-            "lineageTag": "112dea08-1a11-4341-9e7b-22ba05d7651a",
-            "sourceColumn": "NrApolice - Copiar",
->>>>>>> main
             "summarizeBy": "none"
           }
         ],
@@ -74167,10 +74081,6 @@
           {
             "name": "PBI_ResultType",
             "value": "Table"
-          },
-          {
-            "name": "PBI_NavigationStepName",
-            "value": "Navegação"
           }
         ],
         "columns": [
@@ -74238,12 +74148,10 @@
             "source": {
               "expression": [
                 "let",
-                "    Fonte = Parquet.Document(AzureStorage.BlobContents(\"https://execmestreprdadl.blob.core.windows.net/storagemaster/DELIVERY/INTELIGENCIA_E_PERFORMANCE_CORPORATE/curated/Crossell/Crossell.parquet\"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null]),",
+                "    Fonte = crossell,",
                 "    #\"Linhas Filtradas\" = Table.SelectRows(Fonte, each [CNPJGrupoEconomico] <> null and [CNPJGrupoEconomico] <> \"\"),",
                 "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Linhas Filtradas\", {\"CNPJGrupoEconomico\"}),",
-                "    #\"Linhas Filtradas1\" = Table.SelectRows(#\"Duplicatas Removidas\", each [CNPJGrupoEconomico] <> null and [CNPJGrupoEconomico] <> \"\"),",
-                "    #\"Duplicatas Removidas1\" = Table.Distinct(#\"Linhas Filtradas1\", {\"CNPJGrupoEconomico\"}),",
-                "    #\"Valor Substituído\" = Table.ReplaceValue(#\"Duplicatas Removidas1\",\"CAVA\",\"Habitação\",Replacer.ReplaceText,{\"Lista_Grupos_Distintos\"}),",
+                "    #\"Valor Substituído\" = Table.ReplaceValue(#\"Duplicatas Removidas\",\"CAVA\",\"Habitação\",Replacer.ReplaceText,{\"Lista_Grupos_Distintos\"}),",
                 "    #\"Valor Substituído1\" = Table.ReplaceValue(#\"Valor Substituído\",\"MCMV\",\"Habitação\",Replacer.ReplaceText,{\"Lista_Grupos_Distintos\"})",
                 "in",
                 "    #\"Valor Substituído1\""
@@ -74319,10 +74227,6 @@
           {
             "name": "PBI_ResultType",
             "value": "Table"
-          },
-          {
-            "name": "PBI_NavigationStepName",
-            "value": "Navegação"
           }
         ],
         "columns": [
