@@ -64205,6 +64205,22 @@
             "lineageTag": "e4ed871f-0770-4128-b3ce-1fe1302b05d1",
             "sourceColumn": "NrApolice - Copiar",
             "summarizeBy": "none"
+          },
+          {
+            "name": "JoaoVictorDsCanal",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "expression": "COUNT('Emissão'[DsCanalVenda])",
+            "formatString": "0",
+            "isDataTypeInferred": true,
+            "lineageTag": "232b45be-4cac-4d1b-b442-0e13e26f88d2",
+            "summarizeBy": "sum",
+            "type": "calculated"
           }
         ],
         "lineageTag": "fcc6fd21-8a0d-4e1d-9e4e-31f28f866622",
@@ -69269,7 +69285,11 @@
         "annotations": [
           {
             "name": "PBI_ResultType",
-            "value": "Exception"
+            "value": "Table"
+          },
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navegação"
           }
         ],
         "columns": [
@@ -69325,6 +69345,19 @@
             "lineageTag": "5c53a682-060f-4e06-acba-0b5f1ba3e28d",
             "sourceColumn": "Cross Sell",
             "summarizeBy": "none"
+          },
+          {
+            "name": "JoaoVictorLista_Grupos_Distintos - Copiar",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "a809bd81-6400-4d0f-b4fc-b948ef92fdea",
+            "sourceColumn": "JoaoVictorLista_Grupos_Distintos - Copiar",
+            "summarizeBy": "none"
           }
         ],
         "excludeFromModelRefresh": true,
@@ -69338,9 +69371,11 @@
                 "let",
                 "    Fonte = Parquet.Document(AzureStorage.BlobContents(\"https://execmestreprdadl.blob.core.windows.net/storagemaster/DELIVERY/INTELIGENCIA_E_PERFORMANCE_CORPORATE/curated/Crossell/Crossell.parquet\"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null]),",
                 "    #\"Linhas Filtradas\" = Table.SelectRows(Fonte, each [CNPJGrupoEconomico] <> null and [CNPJGrupoEconomico] <> \"\"),",
-                "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Linhas Filtradas\", {\"CNPJGrupoEconomico\"})",
+                "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Linhas Filtradas\", {\"CNPJGrupoEconomico\"}),",
+                "    #\"Coluna Duplicada\" = Table.DuplicateColumn(#\"Duplicatas Removidas\", \"Lista_Grupos_Distintos\", \"Lista_Grupos_Distintos - Copiar\"),",
+                "    #\"Colunas Renomeadas\" = Table.RenameColumns(#\"Coluna Duplicada\",{{\"Lista_Grupos_Distintos - Copiar\", \"JoaoVictorLista_Grupos_Distintos - Copiar\"}})",
                 "in",
-                "    #\"Duplicatas Removidas\""
+                "    #\"Colunas Renomeadas\""
               ],
               "type": "m"
             }
