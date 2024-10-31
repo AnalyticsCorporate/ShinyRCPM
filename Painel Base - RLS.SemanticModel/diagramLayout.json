@@ -853,6 +853,16 @@
             "width": 234
           },
           "zIndex": 0
+        },
+        {
+          "location": {},
+          "nodeIndex": "Joao2Crossell",
+          "nodeLineageTag": "0b0ecc53-0d7c-440f-a393-0044d5d1ab66",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
         }
       ],
       "name": "All tables",
