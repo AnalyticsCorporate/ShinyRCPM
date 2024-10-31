@@ -12,7 +12,7 @@
       },
       {
         "name": "PBI_QueryOrder",
-        "value": "[\"OP_PRODUTOS_ORIG\",\"NINJA - Oportunidade com Tarefa\",\"NINJA - contas com dt criação\",\"Balcoes\",\"Times Comerciais\",\"Indicador Medidas\",\"Produtos\",\"Hierarquia - Usuários - Performance\",\"Emissão\",\"primeiraemissao\",\"Hierarquia - Ambos\",\"Hierarquia Renov - WD marc\",\"Mudanças de Operação\",\"Metas2023\",\"Metas - Times\",\"Metas2022Time\",\"Metas\",\"METAS2021 -orig\",\"METAS2021\",\"Metas2022\",\"Renovacao\",\"Grupo de Produto\",\"Medidas Seguradora\",\"emails - permissoes\",\"Medidas\",\"clientespipe\",\"DC - IndicadorMedidasDesempenho\",\"DC - SelectAcumuladoMensal\",\"Emissão Hierarquia\",\"Times com meta\",\"Seguradoras\",\"Seg CNPJ\",\"Seg SF\",\"usuarios\",\"Emissão - WD\",\"Base de calculo para RENOVAÇÂO -  WD\",\"Sinistros\",\"usuarios checkpoint\",\"crossell\",\"NINJA - Oportunidades e produto\",\"Hierarquia - Oportunidade\",\"Times Emissao\",\"Atualização\",\"UsuariosEmissao\",\"Comissão Receita\",\"CMG - EmpresasTipo\",\"Emissão Parceiro\",\"NINJA - Oportunidades e cotaçõe\",\"NINJA - leads por status\",\"rfm\",\"contas\",\"OPs perdidas\",\"cnpjgrupo\",\"EmissaoRFM\",\"crossellRFM\",\"CelulaTecnica\",\"Produtos Crossell\",\"Produtos ja emitidos\",\"DC - MetaKRs\",\"Clientes\",\"Feriados\",\"Oportunidades - puxadinho\",\"Id Oportunidade\",\"CarteiraBB\"]"
+        "value": "[\"OP_PRODUTOS_ORIG\",\"NINJA - Oportunidade com Tarefa\",\"NINJA - contas com dt criação\",\"Balcoes\",\"Times Comerciais\",\"Indicador Medidas\",\"Produtos\",\"Hierarquia - Usuários - Performance\",\"Emissão\",\"primeiraemissao\",\"Hierarquia - Ambos\",\"Hierarquia Renov - WD marc\",\"Mudanças de Operação\",\"Metas2023\",\"Metas - Times\",\"Metas2022Time\",\"Metas\",\"METAS2021 -orig\",\"METAS2021\",\"Metas2022\",\"Renovacao\",\"Grupo de Produto\",\"Medidas Seguradora\",\"emails - permissoes\",\"Medidas\",\"clientespipe\",\"DC - IndicadorMedidasDesempenho\",\"DC - SelectAcumuladoMensal\",\"Emissão Hierarquia\",\"Times com meta\",\"Seguradoras\",\"Seg CNPJ\",\"Seg SF\",\"usuarios\",\"Emissão - WD\",\"Base de calculo para RENOVAÇÂO -  WD\",\"Sinistros\",\"usuarios checkpoint\",\"crossell\",\"NINJA - Oportunidades e produto\",\"Hierarquia - Oportunidade\",\"Times Emissao\",\"Atualização\",\"UsuariosEmissao\",\"Comissão Receita\",\"CMG - EmpresasTipo\",\"Emissão Parceiro\",\"NINJA - Oportunidades e cotaçõe\",\"NINJA - leads por status\",\"rfm\",\"contas\",\"OPs perdidas\",\"cnpjgrupo\",\"EmissaoRFM\",\"crossellRFM\",\"CelulaTecnica\",\"Produtos Crossell\",\"Produtos ja emitidos\",\"DC - MetaKRs\",\"Clientes\",\"Feriados\",\"Oportunidades - puxadinho\",\"Id Oportunidade\",\"CarteiraBB\",\"Joao2Crossell\"]"
       },
       {
         "name": "PBI_ProTooling",
@@ -61291,6 +61291,25 @@
         "fromTable": "Base BB",
         "toColumn": "IDVetor",
         "toTable": "Hierarquia BB"
+      },
+      {
+        "name": "AutoDetected_dbd662e2-701e-4720-8622-386b7d7c6989",
+        "crossFilteringBehavior": "bothDirections",
+        "fromCardinality": "one",
+        "fromColumn": "CNPJGrupoEconomico",
+        "fromTable": "Joao2Crossell",
+        "toColumn": "CNPJGrupoEconomico",
+        "toTable": "rfm"
+      },
+      {
+        "name": "AutoDetected_889e018b-0524-4328-bc54-b3947e64d25d",
+        "crossFilteringBehavior": "bothDirections",
+        "fromCardinality": "one",
+        "fromColumn": "CNPJGrupoEconomico",
+        "fromTable": "Joao2Crossell",
+        "isActive": false,
+        "toColumn": "CNPJGrupoEconomico",
+        "toTable": "crossell"
       }
     ],
     "roles": [
@@ -64205,6 +64224,22 @@
             "lineageTag": "e4ed871f-0770-4128-b3ce-1fe1302b05d1",
             "sourceColumn": "NrApolice - Copiar",
             "summarizeBy": "none"
+          },
+          {
+            "name": "TesteCountApolice",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "expression": "COUNT('Emissão'[NrApolice])",
+            "formatString": "0",
+            "isDataTypeInferred": true,
+            "lineageTag": "56500807-0d8f-498b-9019-feb583b0459d",
+            "summarizeBy": "sum",
+            "type": "calculated"
           }
         ],
         "lineageTag": "fcc6fd21-8a0d-4e1d-9e4e-31f28f866622",
@@ -69269,7 +69304,11 @@
         "annotations": [
           {
             "name": "PBI_ResultType",
-            "value": "Exception"
+            "value": "Table"
+          },
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navegação"
           }
         ],
         "columns": [
@@ -69325,6 +69364,19 @@
             "lineageTag": "5c53a682-060f-4e06-acba-0b5f1ba3e28d",
             "sourceColumn": "Cross Sell",
             "summarizeBy": "none"
+          },
+          {
+            "name": "Joao2Cross Sell - Cópia",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "711c27c7-1590-4433-b658-20f522fa64b9",
+            "sourceColumn": "Joao2Cross Sell - Cópia",
+            "summarizeBy": "none"
           }
         ],
         "excludeFromModelRefresh": true,
@@ -69338,9 +69390,11 @@
                 "let",
                 "    Fonte = Parquet.Document(AzureStorage.BlobContents(\"https://execmestreprdadl.blob.core.windows.net/storagemaster/DELIVERY/INTELIGENCIA_E_PERFORMANCE_CORPORATE/curated/Crossell/Crossell.parquet\"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null]),",
                 "    #\"Linhas Filtradas\" = Table.SelectRows(Fonte, each [CNPJGrupoEconomico] <> null and [CNPJGrupoEconomico] <> \"\"),",
-                "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Linhas Filtradas\", {\"CNPJGrupoEconomico\"})",
+                "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Linhas Filtradas\", {\"CNPJGrupoEconomico\"}),",
+                "    #\"Coluna Duplicada\" = Table.DuplicateColumn(#\"Duplicatas Removidas\", \"Cross Sell\", \"Cross Sell - Copiar\"),",
+                "    #\"Colunas Renomeadas\" = Table.RenameColumns(#\"Coluna Duplicada\",{{\"Cross Sell - Copiar\", \"Joao2Cross Sell - Cópia\"}})",
                 "in",
-                "    #\"Duplicatas Removidas\""
+                "    #\"Colunas Renomeadas\""
               ],
               "type": "m"
             }
@@ -76697,6 +76751,94 @@
                 "    )"
               ],
               "type": "calculated"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Joao2Crossell",
+        "annotations": [
+          {
+            "name": "PBI_NavigationStepName",
+            "value": "Navegação"
+          },
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "CNPJGrupoEconomico",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "e3e5cf72-046d-44b3-b23e-746e6645c315",
+            "sourceColumn": "CNPJGrupoEconomico",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Contagem_de_Grupos_Distintos",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "59ec22e0-2e3e-48fd-8c4f-355c2ab062c6",
+            "sourceColumn": "Contagem_de_Grupos_Distintos",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Lista_Grupos_Distintos",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "ce77ee68-3ca2-4d10-ba8e-0ca190fe69cc",
+            "sourceColumn": "Lista_Grupos_Distintos",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Cross Sell",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "18d47956-a356-49e0-82c1-043e5be5ba96",
+            "sourceColumn": "Cross Sell",
+            "summarizeBy": "none"
+          }
+        ],
+        "excludeFromModelRefresh": true,
+        "lineageTag": "0b0ecc53-0d7c-440f-a393-0044d5d1ab66",
+        "partitions": [
+          {
+            "name": "Joao2Crossell",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let",
+                "    Fonte = Parquet.Document(AzureStorage.BlobContents(\"https://execmestreprdadl.blob.core.windows.net/storagemaster/DELIVERY/INTELIGENCIA_E_PERFORMANCE_CORPORATE/curated/Crossell/Crossell.parquet\"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null]),",
+                "    #\"Linhas Filtradas\" = Table.SelectRows(Fonte, each [CNPJGrupoEconomico] <> null and [CNPJGrupoEconomico] <> \"\"),",
+                "    #\"Duplicatas Removidas\" = Table.Distinct(#\"Linhas Filtradas\", {\"CNPJGrupoEconomico\"}),",
+                "    #\"Linhas Filtradas1\" = Table.SelectRows(#\"Duplicatas Removidas\", each ([CNPJGrupoEconomico] = \"00000000000191\" or [CNPJGrupoEconomico] = \"00000208000100\" or [CNPJGrupoEconomico] = \"00001180000126\" or [CNPJGrupoEconomico] = \"00016058000123\"))",
+                "in",
+                "    #\"Linhas Filtradas1\""
+              ],
+              "type": "m"
             }
           }
         ]
